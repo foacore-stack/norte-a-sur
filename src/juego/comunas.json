@@ -1,0 +1,3098 @@
+{
+ "fuente": "INE, Censo 2017: capas Comunas, Ciudades, Pueblos, Aldeas y Caseríos (SIG Corporativo INE, services5.arcgis.com/hUyD8u3TeZLKPe4T)",
+ "obtenido": "2026-12-14",
+ "excluidas": [
+  "5201",
+  "5104",
+  "12202"
+ ],
+ "comunas": [
+  {
+   "codigo": "15202",
+   "nombre": "General Lagos",
+   "region": "Arica y Parinacota",
+   "lat": -17.5924,
+   "lon": -69.4865,
+   "cabecera": "Visviri",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "15201",
+   "nombre": "Putre",
+   "region": "Arica y Parinacota",
+   "lat": -18.1971,
+   "lon": -69.5598,
+   "cabecera": "Putre",
+   "origen": "capital"
+  },
+  {
+   "codigo": "15101",
+   "nombre": "Arica",
+   "region": "Arica y Parinacota",
+   "lat": -18.4764,
+   "lon": -70.2927,
+   "cabecera": "Arica",
+   "origen": "capital"
+  },
+  {
+   "codigo": "15102",
+   "nombre": "Camarones",
+   "region": "Arica y Parinacota",
+   "lat": -19.1549,
+   "lon": -70.2069,
+   "cabecera": "Cuya",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "1403",
+   "nombre": "Colchane",
+   "region": "Tarapacá",
+   "lat": -19.2604,
+   "lon": -68.6409,
+   "cabecera": "Colchane",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "1402",
+   "nombre": "Camiña",
+   "region": "Tarapacá",
+   "lat": -19.3117,
+   "lon": -69.4273,
+   "cabecera": "Camiña",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "1404",
+   "nombre": "Huara",
+   "region": "Tarapacá",
+   "lat": -19.9955,
+   "lon": -69.7707,
+   "cabecera": "Huara",
+   "origen": "capital"
+  },
+  {
+   "codigo": "1101",
+   "nombre": "Iquique",
+   "region": "Tarapacá",
+   "lat": -20.2379,
+   "lon": -70.1351,
+   "cabecera": "Iquique",
+   "origen": "capital"
+  },
+  {
+   "codigo": "1401",
+   "nombre": "Pozo Almonte",
+   "region": "Tarapacá",
+   "lat": -20.2576,
+   "lon": -69.7816,
+   "cabecera": "Pozo Almonte",
+   "origen": "capital"
+  },
+  {
+   "codigo": "1107",
+   "nombre": "Alto Hospicio",
+   "region": "Tarapacá",
+   "lat": -20.269,
+   "lon": -70.0896,
+   "cabecera": "Alto Hospicio",
+   "origen": "capital"
+  },
+  {
+   "codigo": "1405",
+   "nombre": "Pica",
+   "region": "Tarapacá",
+   "lat": -20.4926,
+   "lon": -69.3287,
+   "cabecera": "Pica",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2202",
+   "nombre": "Ollagüe",
+   "region": "Antofagasta",
+   "lat": -21.4575,
+   "lon": -68.3154,
+   "cabecera": "",
+   "origen": "centroide"
+  },
+  {
+   "codigo": "2301",
+   "nombre": "Tocopilla",
+   "region": "Antofagasta",
+   "lat": -22.0861,
+   "lon": -70.1967,
+   "cabecera": "Tocopilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2302",
+   "nombre": "María Elena",
+   "region": "Antofagasta",
+   "lat": -22.3405,
+   "lon": -69.6636,
+   "cabecera": "María Elena",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2201",
+   "nombre": "Calama",
+   "region": "Antofagasta",
+   "lat": -22.4598,
+   "lon": -68.9215,
+   "cabecera": "Calama",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2103",
+   "nombre": "Sierra Gorda",
+   "region": "Antofagasta",
+   "lat": -22.8911,
+   "lon": -69.3197,
+   "cabecera": "Sierra Gorda",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "2203",
+   "nombre": "San Pedro de Atacama",
+   "region": "Antofagasta",
+   "lat": -22.9083,
+   "lon": -68.1974,
+   "cabecera": "San Pedro de Atacama",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2102",
+   "nombre": "Mejillones",
+   "region": "Antofagasta",
+   "lat": -23.1035,
+   "lon": -70.4512,
+   "cabecera": "Mejillones",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2101",
+   "nombre": "Antofagasta",
+   "region": "Antofagasta",
+   "lat": -23.5955,
+   "lon": -70.3965,
+   "cabecera": "Antofagasta",
+   "origen": "capital"
+  },
+  {
+   "codigo": "2104",
+   "nombre": "Taltal",
+   "region": "Antofagasta",
+   "lat": -25.4052,
+   "lon": -70.4787,
+   "cabecera": "Taltal",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3201",
+   "nombre": "Chañaral",
+   "region": "Atacama",
+   "lat": -26.3446,
+   "lon": -70.62,
+   "cabecera": "Chañaral",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3202",
+   "nombre": "Diego de Almagro",
+   "region": "Atacama",
+   "lat": -26.3919,
+   "lon": -70.0456,
+   "cabecera": "Diego de Almagro",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3102",
+   "nombre": "Caldera",
+   "region": "Atacama",
+   "lat": -27.0671,
+   "lon": -70.8178,
+   "cabecera": "Caldera",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3101",
+   "nombre": "Copiapó",
+   "region": "Atacama",
+   "lat": -27.3834,
+   "lon": -70.3093,
+   "cabecera": "Copiapó",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3103",
+   "nombre": "Tierra Amarilla",
+   "region": "Atacama",
+   "lat": -27.4844,
+   "lon": -70.2654,
+   "cabecera": "Tierra Amarilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3304",
+   "nombre": "Huasco",
+   "region": "Atacama",
+   "lat": -28.4683,
+   "lon": -71.2173,
+   "cabecera": "Huasco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3303",
+   "nombre": "Freirina",
+   "region": "Atacama",
+   "lat": -28.5099,
+   "lon": -71.0811,
+   "cabecera": "Freirina",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3301",
+   "nombre": "Vallenar",
+   "region": "Atacama",
+   "lat": -28.5792,
+   "lon": -70.7642,
+   "cabecera": "Vallenar",
+   "origen": "capital"
+  },
+  {
+   "codigo": "3302",
+   "nombre": "Alto del Carmen",
+   "region": "Atacama",
+   "lat": -28.7581,
+   "lon": -70.4857,
+   "cabecera": "Alto del Carmen",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "4104",
+   "nombre": "La Higuera",
+   "region": "Coquimbo",
+   "lat": -29.5114,
+   "lon": -71.2016,
+   "cabecera": "La Higuera",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4101",
+   "nombre": "La Serena",
+   "region": "Coquimbo",
+   "lat": -29.9165,
+   "lon": -71.2424,
+   "cabecera": "La Serena",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4102",
+   "nombre": "Coquimbo",
+   "region": "Coquimbo",
+   "lat": -29.9734,
+   "lon": -71.312,
+   "cabecera": "Coquimbo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4105",
+   "nombre": "Paiguano",
+   "region": "Coquimbo",
+   "lat": -30.0276,
+   "lon": -70.5183,
+   "cabecera": "Paihuano",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "4106",
+   "nombre": "Vicuña",
+   "region": "Coquimbo",
+   "lat": -30.0297,
+   "lon": -70.7066,
+   "cabecera": "Vicuña",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4103",
+   "nombre": "Andacollo",
+   "region": "Coquimbo",
+   "lat": -30.2386,
+   "lon": -71.0824,
+   "cabecera": "Andacollo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4305",
+   "nombre": "Río Hurtado",
+   "region": "Coquimbo",
+   "lat": -30.4305,
+   "lon": -70.6537,
+   "cabecera": "",
+   "origen": "centroide"
+  },
+  {
+   "codigo": "4301",
+   "nombre": "Ovalle",
+   "region": "Coquimbo",
+   "lat": -30.5965,
+   "lon": -71.1961,
+   "cabecera": "Ovalle",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4303",
+   "nombre": "Monte Patria",
+   "region": "Coquimbo",
+   "lat": -30.6978,
+   "lon": -70.963,
+   "cabecera": "Monte Patria",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4304",
+   "nombre": "Punitaqui",
+   "region": "Coquimbo",
+   "lat": -30.8326,
+   "lon": -71.2575,
+   "cabecera": "Punitaqui",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4302",
+   "nombre": "Combarbalá",
+   "region": "Coquimbo",
+   "lat": -31.1785,
+   "lon": -71.0036,
+   "cabecera": "Combarbalá",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4202",
+   "nombre": "Canela",
+   "region": "Coquimbo",
+   "lat": -31.402,
+   "lon": -71.4574,
+   "cabecera": "Canela Baja",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4201",
+   "nombre": "Illapel",
+   "region": "Coquimbo",
+   "lat": -31.6323,
+   "lon": -71.1704,
+   "cabecera": "Illapel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4204",
+   "nombre": "Salamanca",
+   "region": "Coquimbo",
+   "lat": -31.7793,
+   "lon": -70.9661,
+   "cabecera": "Salamanca",
+   "origen": "capital"
+  },
+  {
+   "codigo": "4203",
+   "nombre": "Los Vilos",
+   "region": "Coquimbo",
+   "lat": -31.9121,
+   "lon": -71.503,
+   "cabecera": "Los Vilos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5404",
+   "nombre": "Petorca",
+   "region": "Valparaíso",
+   "lat": -32.2529,
+   "lon": -70.9361,
+   "cabecera": "Petorca",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5402",
+   "nombre": "Cabildo",
+   "region": "Valparaíso",
+   "lat": -32.4301,
+   "lon": -71.0693,
+   "cabecera": "Cabildo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5401",
+   "nombre": "La Ligua",
+   "region": "Valparaíso",
+   "lat": -32.4521,
+   "lon": -71.236,
+   "cabecera": "La Ligua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5403",
+   "nombre": "Papudo",
+   "region": "Valparaíso",
+   "lat": -32.5057,
+   "lon": -71.439,
+   "cabecera": "Papudo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5405",
+   "nombre": "Zapallar",
+   "region": "Valparaíso",
+   "lat": -32.5553,
+   "lon": -71.4567,
+   "cabecera": "Zapallar",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5705",
+   "nombre": "Putaendo",
+   "region": "Valparaíso",
+   "lat": -32.6218,
+   "lon": -70.7132,
+   "cabecera": "Putaendo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5105",
+   "nombre": "Puchuncaví",
+   "region": "Valparaíso",
+   "lat": -32.7125,
+   "lon": -71.4086,
+   "cabecera": "Puchuncaví",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5506",
+   "nombre": "Nogales",
+   "region": "Valparaíso",
+   "lat": -32.7353,
+   "lon": -71.2069,
+   "cabecera": "Nogales",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5701",
+   "nombre": "San Felipe",
+   "region": "Valparaíso",
+   "lat": -32.7494,
+   "lon": -70.714,
+   "cabecera": "San Felipe",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5706",
+   "nombre": "Santa María",
+   "region": "Valparaíso",
+   "lat": -32.7497,
+   "lon": -70.6496,
+   "cabecera": "Santa María",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5704",
+   "nombre": "Panquehue",
+   "region": "Valparaíso",
+   "lat": -32.7817,
+   "lon": -70.8452,
+   "cabecera": "Panquehue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5502",
+   "nombre": "Calera",
+   "region": "Valparaíso",
+   "lat": -32.7853,
+   "lon": -71.2014,
+   "cabecera": "La Calera",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5702",
+   "nombre": "Catemu",
+   "region": "Valparaíso",
+   "lat": -32.7864,
+   "lon": -70.963,
+   "cabecera": "Catemu",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5107",
+   "nombre": "Quintero",
+   "region": "Valparaíso",
+   "lat": -32.7898,
+   "lon": -71.5212,
+   "cabecera": "Quintero",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5304",
+   "nombre": "San Esteban",
+   "region": "Valparaíso",
+   "lat": -32.803,
+   "lon": -70.581,
+   "cabecera": "San Esteban",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5503",
+   "nombre": "Hijuelas",
+   "region": "Valparaíso",
+   "lat": -32.8086,
+   "lon": -71.1437,
+   "cabecera": "Hijuelas",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5504",
+   "nombre": "La Cruz",
+   "region": "Valparaíso",
+   "lat": -32.8317,
+   "lon": -71.2316,
+   "cabecera": "La Cruz",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5301",
+   "nombre": "Los Andes",
+   "region": "Valparaíso",
+   "lat": -32.8363,
+   "lon": -70.5998,
+   "cabecera": "Los Andes",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5703",
+   "nombre": "Llaillay",
+   "region": "Valparaíso",
+   "lat": -32.8414,
+   "lon": -70.9576,
+   "cabecera": "Llaillay",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5303",
+   "nombre": "Rinconada",
+   "region": "Valparaíso",
+   "lat": -32.8462,
+   "lon": -70.6883,
+   "cabecera": "Rinconada",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5302",
+   "nombre": "Calle Larga",
+   "region": "Valparaíso",
+   "lat": -32.8618,
+   "lon": -70.6292,
+   "cabecera": "Calle Larga",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5501",
+   "nombre": "Quillota",
+   "region": "Valparaíso",
+   "lat": -32.8821,
+   "lon": -71.2497,
+   "cabecera": "Quillota",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5103",
+   "nombre": "Concón",
+   "region": "Valparaíso",
+   "lat": -32.9332,
+   "lon": -71.5093,
+   "cabecera": "Concón",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5803",
+   "nombre": "Olmué",
+   "region": "Valparaíso",
+   "lat": -32.9941,
+   "lon": -71.1741,
+   "cabecera": "Olmué",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5802",
+   "nombre": "Limache",
+   "region": "Valparaíso",
+   "lat": -32.9976,
+   "lon": -71.2604,
+   "cabecera": "Limache",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5109",
+   "nombre": "Viña del Mar",
+   "region": "Valparaíso",
+   "lat": -33.0275,
+   "lon": -71.5154,
+   "cabecera": "Viña del Mar",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5804",
+   "nombre": "Villa Alemana",
+   "region": "Valparaíso",
+   "lat": -33.0463,
+   "lon": -71.3706,
+   "cabecera": "Villa Alemana",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5801",
+   "nombre": "Quilpué",
+   "region": "Valparaíso",
+   "lat": -33.0542,
+   "lon": -71.4321,
+   "cabecera": "Quilpué",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5101",
+   "nombre": "Valparaíso",
+   "region": "Valparaíso",
+   "lat": -33.0584,
+   "lon": -71.6108,
+   "cabecera": "Valparaíso",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13303",
+   "nombre": "Tiltil",
+   "region": "Metropolitana",
+   "lat": -33.0844,
+   "lon": -70.9251,
+   "cabecera": "Tiltil",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13301",
+   "nombre": "Colina",
+   "region": "Metropolitana",
+   "lat": -33.2002,
+   "lon": -70.6669,
+   "cabecera": "Colina",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13302",
+   "nombre": "Lampa",
+   "region": "Metropolitana",
+   "lat": -33.2871,
+   "lon": -70.8773,
+   "cabecera": "Lampa",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5102",
+   "nombre": "Casablanca",
+   "region": "Valparaíso",
+   "lat": -33.3163,
+   "lon": -71.4045,
+   "cabecera": "Casablanca",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13115",
+   "nombre": "Lo Barnechea",
+   "region": "Metropolitana",
+   "lat": -33.3434,
+   "lon": -70.5175,
+   "cabecera": "Lo Barnechea",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13125",
+   "nombre": "Quilicura",
+   "region": "Metropolitana",
+   "lat": -33.3589,
+   "lon": -70.7235,
+   "cabecera": "Qulicura",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13107",
+   "nombre": "Huechuraba",
+   "region": "Metropolitana",
+   "lat": -33.3695,
+   "lon": -70.6465,
+   "cabecera": "Huechuraba",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5602",
+   "nombre": "Algarrobo",
+   "region": "Valparaíso",
+   "lat": -33.3703,
+   "lon": -71.6651,
+   "cabecera": "Algarrobo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13132",
+   "nombre": "Vitacura",
+   "region": "Metropolitana",
+   "lat": -33.3791,
+   "lon": -70.5726,
+   "cabecera": "Vitacura",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13104",
+   "nombre": "Conchalí",
+   "region": "Metropolitana",
+   "lat": -33.3834,
+   "lon": -70.6766,
+   "cabecera": "Conchalí",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13128",
+   "nombre": "Renca",
+   "region": "Metropolitana",
+   "lat": -33.4018,
+   "lon": -70.7278,
+   "cabecera": "Renca",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13503",
+   "nombre": "Curacaví",
+   "region": "Metropolitana",
+   "lat": -33.4037,
+   "lon": -71.1365,
+   "cabecera": "Curacaví",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13114",
+   "nombre": "Las Condes",
+   "region": "Metropolitana",
+   "lat": -33.4048,
+   "lon": -70.5387,
+   "cabecera": "Las Condes",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13127",
+   "nombre": "Recoleta",
+   "region": "Metropolitana",
+   "lat": -33.4053,
+   "lon": -70.6393,
+   "cabecera": "Recoleta",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5604",
+   "nombre": "El Quisco",
+   "region": "Valparaíso",
+   "lat": -33.4089,
+   "lon": -71.6872,
+   "cabecera": "El Quisco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13108",
+   "nombre": "Independencia",
+   "region": "Metropolitana",
+   "lat": -33.4144,
+   "lon": -70.6651,
+   "cabecera": "Independencia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13103",
+   "nombre": "Cerro Navia",
+   "region": "Metropolitana",
+   "lat": -33.4222,
+   "lon": -70.7441,
+   "cabecera": "Cerro Navia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13126",
+   "nombre": "Quinta Normal",
+   "region": "Metropolitana",
+   "lat": -33.4276,
+   "lon": -70.7011,
+   "cabecera": "Quinta Normal",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13123",
+   "nombre": "Providencia",
+   "region": "Metropolitana",
+   "lat": -33.4316,
+   "lon": -70.612,
+   "cabecera": "Providencia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13124",
+   "nombre": "Pudahuel",
+   "region": "Metropolitana",
+   "lat": -33.4451,
+   "lon": -70.758,
+   "cabecera": "Pudahuel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13113",
+   "nombre": "La Reina",
+   "region": "Metropolitana",
+   "lat": -33.4462,
+   "lon": -70.5419,
+   "cabecera": "La Reina",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13117",
+   "nombre": "Lo Prado",
+   "region": "Metropolitana",
+   "lat": -33.4468,
+   "lon": -70.723,
+   "cabecera": "Lo Prado",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13101",
+   "nombre": "Santiago",
+   "region": "Metropolitana",
+   "lat": -33.4533,
+   "lon": -70.6566,
+   "cabecera": "Santiago",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5605",
+   "nombre": "El Tabo",
+   "region": "Valparaíso",
+   "lat": -33.4563,
+   "lon": -71.6492,
+   "cabecera": "El Tabo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13120",
+   "nombre": "Ñuñoa",
+   "region": "Metropolitana",
+   "lat": -33.4578,
+   "lon": -70.5988,
+   "cabecera": "Ñuñoa",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13106",
+   "nombre": "Estación Central",
+   "region": "Metropolitana",
+   "lat": -33.4641,
+   "lon": -70.7007,
+   "cabecera": "Estación Central",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13122",
+   "nombre": "Peñalolén",
+   "region": "Metropolitana",
+   "lat": -33.4867,
+   "lon": -70.5467,
+   "cabecera": "Peñalolén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13118",
+   "nombre": "Macul",
+   "region": "Metropolitana",
+   "lat": -33.4893,
+   "lon": -70.5999,
+   "cabecera": "Macul",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13121",
+   "nombre": "Pedro Aguirre Cerda",
+   "region": "Metropolitana",
+   "lat": -33.4915,
+   "lon": -70.6755,
+   "cabecera": "Pedro Aguirre Cerda",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13129",
+   "nombre": "San Joaquín",
+   "region": "Metropolitana",
+   "lat": -33.496,
+   "lon": -70.6284,
+   "cabecera": "San Joaquín",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13130",
+   "nombre": "San Miguel",
+   "region": "Metropolitana",
+   "lat": -33.499,
+   "lon": -70.6515,
+   "cabecera": "San Miguel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13102",
+   "nombre": "Cerrillos",
+   "region": "Metropolitana",
+   "lat": -33.4995,
+   "lon": -70.7123,
+   "cabecera": "Cerrillos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13504",
+   "nombre": "María Pinto",
+   "region": "Metropolitana",
+   "lat": -33.5152,
+   "lon": -71.1208,
+   "cabecera": "María Pinto",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13119",
+   "nombre": "Maipú",
+   "region": "Metropolitana",
+   "lat": -33.5186,
+   "lon": -70.764,
+   "cabecera": "Maipú",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13116",
+   "nombre": "Lo Espejo",
+   "region": "Metropolitana",
+   "lat": -33.5204,
+   "lon": -70.6897,
+   "cabecera": "Lo Espejo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13109",
+   "nombre": "La Cisterna",
+   "region": "Metropolitana",
+   "lat": -33.5301,
+   "lon": -70.6638,
+   "cabecera": "La Cisterna",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13110",
+   "nombre": "La Florida",
+   "region": "Metropolitana",
+   "lat": -33.5347,
+   "lon": -70.5728,
+   "cabecera": "La Florida",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13111",
+   "nombre": "La Granja",
+   "region": "Metropolitana",
+   "lat": -33.5356,
+   "lon": -70.6225,
+   "cabecera": "La Granja",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13131",
+   "nombre": "San Ramón",
+   "region": "Metropolitana",
+   "lat": -33.5405,
+   "lon": -70.6424,
+   "cabecera": "San Ramón",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5603",
+   "nombre": "Cartagena",
+   "region": "Valparaíso",
+   "lat": -33.5431,
+   "lon": -71.5941,
+   "cabecera": "Cartagena",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13105",
+   "nombre": "El Bosque",
+   "region": "Metropolitana",
+   "lat": -33.5628,
+   "lon": -70.6762,
+   "cabecera": "El Bosque",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13604",
+   "nombre": "Padre Hurtado",
+   "region": "Metropolitana",
+   "lat": -33.5694,
+   "lon": -70.8131,
+   "cabecera": "Padre Hurtado",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13112",
+   "nombre": "La Pintana",
+   "region": "Metropolitana",
+   "lat": -33.5876,
+   "lon": -70.6371,
+   "cabecera": "La Pintana",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13401",
+   "nombre": "San Bernardo",
+   "region": "Metropolitana",
+   "lat": -33.5931,
+   "lon": -70.7001,
+   "cabecera": "San Bernardo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5601",
+   "nombre": "San Antonio",
+   "region": "Valparaíso",
+   "lat": -33.5952,
+   "lon": -71.6068,
+   "cabecera": "San Antonio",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13201",
+   "nombre": "Puente Alto",
+   "region": "Metropolitana",
+   "lat": -33.5963,
+   "lon": -70.5658,
+   "cabecera": "Puente Alto",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13605",
+   "nombre": "Peñaflor",
+   "region": "Metropolitana",
+   "lat": -33.6069,
+   "lon": -70.8755,
+   "cabecera": "Peñaflor",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13403",
+   "nombre": "Calera de Tango",
+   "region": "Metropolitana",
+   "lat": -33.6231,
+   "lon": -70.7899,
+   "cabecera": "",
+   "origen": "centroide"
+  },
+  {
+   "codigo": "13202",
+   "nombre": "Pirque",
+   "region": "Metropolitana",
+   "lat": -33.6267,
+   "lon": -70.5483,
+   "cabecera": "Pirque",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13203",
+   "nombre": "San José de Maipo",
+   "region": "Metropolitana",
+   "lat": -33.6401,
+   "lon": -70.3514,
+   "cabecera": "San José de Maipo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "5606",
+   "nombre": "Santo Domingo",
+   "region": "Valparaíso",
+   "lat": -33.6456,
+   "lon": -71.6251,
+   "cabecera": "Santo Domingo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13601",
+   "nombre": "Talagante",
+   "region": "Metropolitana",
+   "lat": -33.6663,
+   "lon": -70.9325,
+   "cabecera": "Talagante",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13501",
+   "nombre": "Melipilla",
+   "region": "Metropolitana",
+   "lat": -33.686,
+   "lon": -71.2145,
+   "cabecera": "Melipilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13602",
+   "nombre": "El Monte",
+   "region": "Metropolitana",
+   "lat": -33.6905,
+   "lon": -71.0132,
+   "cabecera": "El Monte",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13402",
+   "nombre": "Buin",
+   "region": "Metropolitana",
+   "lat": -33.7368,
+   "lon": -70.7482,
+   "cabecera": "Buin",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13603",
+   "nombre": "Isla de Maipo",
+   "region": "Metropolitana",
+   "lat": -33.753,
+   "lon": -70.9058,
+   "cabecera": "Isla de Maipo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13404",
+   "nombre": "Paine",
+   "region": "Metropolitana",
+   "lat": -33.8113,
+   "lon": -70.7338,
+   "cabecera": "Paine",
+   "origen": "capital"
+  },
+  {
+   "codigo": "13505",
+   "nombre": "San Pedro",
+   "region": "Metropolitana",
+   "lat": -33.8932,
+   "lon": -71.4552,
+   "cabecera": "San Pedro",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "6205",
+   "nombre": "Navidad",
+   "region": "O'Higgins",
+   "lat": -33.9509,
+   "lon": -71.8333,
+   "cabecera": "Navidad",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "6110",
+   "nombre": "Mostazal",
+   "region": "O'Higgins",
+   "lat": -33.9792,
+   "lon": -70.7078,
+   "cabecera": "San Francisco de Mostazal",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "13502",
+   "nombre": "Alhué",
+   "region": "Metropolitana",
+   "lat": -34.0331,
+   "lon": -71.1029,
+   "cabecera": "Villa Alhué",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6102",
+   "nombre": "Codegua",
+   "region": "O'Higgins",
+   "lat": -34.0388,
+   "lon": -70.6584,
+   "cabecera": "Codegua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6106",
+   "nombre": "Graneros",
+   "region": "O'Higgins",
+   "lat": -34.0696,
+   "lon": -70.7289,
+   "cabecera": "Graneros",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6203",
+   "nombre": "Litueche",
+   "region": "O'Higgins",
+   "lat": -34.1191,
+   "lon": -71.7262,
+   "cabecera": "Litueche",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6101",
+   "nombre": "Rancagua",
+   "region": "O'Higgins",
+   "lat": -34.1681,
+   "lon": -70.7381,
+   "cabecera": "Rancagua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6108",
+   "nombre": "Machalí",
+   "region": "O'Higgins",
+   "lat": -34.183,
+   "lon": -70.6652,
+   "cabecera": "Machalí",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6202",
+   "nombre": "La Estrella",
+   "region": "O'Higgins",
+   "lat": -34.2049,
+   "lon": -71.6528,
+   "cabecera": "La Estrella",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "6111",
+   "nombre": "Olivar",
+   "region": "O'Higgins",
+   "lat": -34.2105,
+   "lon": -70.8166,
+   "cabecera": "Olivar Alto",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6105",
+   "nombre": "Doñihue",
+   "region": "O'Higgins",
+   "lat": -34.2321,
+   "lon": -70.9725,
+   "cabecera": "Doñihue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6103",
+   "nombre": "Coinco",
+   "region": "O'Higgins",
+   "lat": -34.2743,
+   "lon": -70.9656,
+   "cabecera": "Coinco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6104",
+   "nombre": "Coltauco",
+   "region": "O'Higgins",
+   "lat": -34.2784,
+   "lon": -71.0681,
+   "cabecera": "Coltauco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6116",
+   "nombre": "Requínoa",
+   "region": "O'Higgins",
+   "lat": -34.2837,
+   "lon": -70.8224,
+   "cabecera": "Requínoa",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6107",
+   "nombre": "Las Cabras",
+   "region": "O'Higgins",
+   "lat": -34.2891,
+   "lon": -71.3068,
+   "cabecera": "Las Cabras",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6114",
+   "nombre": "Quinta de Tilcoco",
+   "region": "O'Higgins",
+   "lat": -34.3561,
+   "lon": -70.9685,
+   "cabecera": "Quinta de Tilcoco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6113",
+   "nombre": "Pichidegua",
+   "region": "O'Higgins",
+   "lat": -34.3621,
+   "lon": -71.2753,
+   "cabecera": "Pichidegua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6112",
+   "nombre": "Peumo",
+   "region": "O'Higgins",
+   "lat": -34.3938,
+   "lon": -71.1713,
+   "cabecera": "Peumo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6201",
+   "nombre": "Pichilemu",
+   "region": "O'Higgins",
+   "lat": -34.3967,
+   "lon": -72.0089,
+   "cabecera": "Pichilemu",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6204",
+   "nombre": "Marchihue",
+   "region": "O'Higgins",
+   "lat": -34.3977,
+   "lon": -71.6201,
+   "cabecera": "Marchihue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6115",
+   "nombre": "Rengo",
+   "region": "O'Higgins",
+   "lat": -34.4036,
+   "lon": -70.856,
+   "cabecera": "Rengo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6117",
+   "nombre": "San Vicente",
+   "region": "O'Higgins",
+   "lat": -34.4372,
+   "lon": -71.0727,
+   "cabecera": "San Vicente de Tagua Tagua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6109",
+   "nombre": "Malloa",
+   "region": "O'Higgins",
+   "lat": -34.4478,
+   "lon": -70.9483,
+   "cabecera": "Malloa",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6307",
+   "nombre": "Peralillo",
+   "region": "O'Higgins",
+   "lat": -34.4795,
+   "lon": -71.4734,
+   "cabecera": "Peralillo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6301",
+   "nombre": "San Fernando",
+   "region": "O'Higgins",
+   "lat": -34.5858,
+   "lon": -70.9894,
+   "cabecera": "San Fernando",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6306",
+   "nombre": "Palmilla",
+   "region": "O'Higgins",
+   "lat": -34.5917,
+   "lon": -71.3608,
+   "cabecera": "Palmilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6309",
+   "nombre": "Pumanque",
+   "region": "O'Higgins",
+   "lat": -34.6014,
+   "lon": -71.6531,
+   "cabecera": "Pumanque",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "6310",
+   "nombre": "Santa Cruz",
+   "region": "O'Higgins",
+   "lat": -34.6347,
+   "lon": -71.3605,
+   "cabecera": "Santa Cruz",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6308",
+   "nombre": "Placilla",
+   "region": "O'Higgins",
+   "lat": -34.6363,
+   "lon": -71.1148,
+   "cabecera": "Placilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6206",
+   "nombre": "Paredones",
+   "region": "O'Higgins",
+   "lat": -34.6481,
+   "lon": -71.9016,
+   "cabecera": "Paredones",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6305",
+   "nombre": "Nancagua",
+   "region": "O'Higgins",
+   "lat": -34.6513,
+   "lon": -71.1984,
+   "cabecera": "Nancagua",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6303",
+   "nombre": "Chimbarongo",
+   "region": "O'Higgins",
+   "lat": -34.7022,
+   "lon": -71.0358,
+   "cabecera": "Chimbarongo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6302",
+   "nombre": "Chépica",
+   "region": "O'Higgins",
+   "lat": -34.7238,
+   "lon": -71.2808,
+   "cabecera": "Chépica",
+   "origen": "capital"
+  },
+  {
+   "codigo": "6304",
+   "nombre": "Lolol",
+   "region": "O'Higgins",
+   "lat": -34.7304,
+   "lon": -71.6525,
+   "cabecera": "Lolol",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7308",
+   "nombre": "Teno",
+   "region": "Maule",
+   "lat": -34.8748,
+   "lon": -71.1607,
+   "cabecera": "Teno",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7309",
+   "nombre": "Vichuquén",
+   "region": "Maule",
+   "lat": -34.8845,
+   "lon": -71.9931,
+   "cabecera": "Vichuquén",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7305",
+   "nombre": "Rauco",
+   "region": "Maule",
+   "lat": -34.922,
+   "lon": -71.3111,
+   "cabecera": "Rauco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7306",
+   "nombre": "Romeral",
+   "region": "Maule",
+   "lat": -34.9569,
+   "lon": -71.1244,
+   "cabecera": "Romeral",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7301",
+   "nombre": "Curicó",
+   "region": "Maule",
+   "lat": -34.9764,
+   "lon": -71.2293,
+   "cabecera": "Curicó",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7302",
+   "nombre": "Hualañé",
+   "region": "Maule",
+   "lat": -34.9815,
+   "lon": -71.7902,
+   "cabecera": "Hualañé",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7303",
+   "nombre": "Licantén",
+   "region": "Maule",
+   "lat": -34.9872,
+   "lon": -71.9801,
+   "cabecera": "Licantén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7307",
+   "nombre": "Sagrada Familia",
+   "region": "Maule",
+   "lat": -34.9994,
+   "lon": -71.3821,
+   "cabecera": "Sagrada Familia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7304",
+   "nombre": "Molina",
+   "region": "Maule",
+   "lat": -35.0878,
+   "lon": -71.2737,
+   "cabecera": "Molina",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7103",
+   "nombre": "Curepto",
+   "region": "Maule",
+   "lat": -35.0945,
+   "lon": -72.0222,
+   "cabecera": "Curepto",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7108",
+   "nombre": "Río Claro",
+   "region": "Maule",
+   "lat": -35.2836,
+   "lon": -71.2618,
+   "cabecera": "Cumpeo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7110",
+   "nombre": "San Rafael",
+   "region": "Maule",
+   "lat": -35.3085,
+   "lon": -71.524,
+   "cabecera": "San Rafael",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7102",
+   "nombre": "Constitución",
+   "region": "Maule",
+   "lat": -35.3346,
+   "lon": -72.4168,
+   "cabecera": "Constitución",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7106",
+   "nombre": "Pelarco",
+   "region": "Maule",
+   "lat": -35.3837,
+   "lon": -71.4442,
+   "cabecera": "Pelarco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7107",
+   "nombre": "Pencahue",
+   "region": "Maule",
+   "lat": -35.3925,
+   "lon": -71.8029,
+   "cabecera": "Pencahue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7101",
+   "nombre": "Talca",
+   "region": "Maule",
+   "lat": -35.4245,
+   "lon": -71.6466,
+   "cabecera": "Talca",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7105",
+   "nombre": "Maule",
+   "region": "Maule",
+   "lat": -35.521,
+   "lon": -71.6897,
+   "cabecera": "Maule",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7109",
+   "nombre": "San Clemente",
+   "region": "Maule",
+   "lat": -35.5356,
+   "lon": -71.4915,
+   "cabecera": "San Clemente",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7104",
+   "nombre": "Empedrado",
+   "region": "Maule",
+   "lat": -35.5919,
+   "lon": -72.2776,
+   "cabecera": "Empedrado",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7406",
+   "nombre": "San Javier",
+   "region": "Maule",
+   "lat": -35.5971,
+   "lon": -71.7212,
+   "cabecera": "San Javier",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7407",
+   "nombre": "Villa Alegre",
+   "region": "Maule",
+   "lat": -35.6823,
+   "lon": -71.7371,
+   "cabecera": "Villa Alegre",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7402",
+   "nombre": "Colbún",
+   "region": "Maule",
+   "lat": -35.6969,
+   "lon": -71.403,
+   "cabecera": "Colbún",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7202",
+   "nombre": "Chanco",
+   "region": "Maule",
+   "lat": -35.7382,
+   "lon": -72.5337,
+   "cabecera": "Chanco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7408",
+   "nombre": "Yerbas Buenas",
+   "region": "Maule",
+   "lat": -35.7461,
+   "lon": -71.5825,
+   "cabecera": "Yerbas Buenas",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7203",
+   "nombre": "Pelluhue",
+   "region": "Maule",
+   "lat": -35.8458,
+   "lon": -72.6358,
+   "cabecera": "Curanipe",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "7401",
+   "nombre": "Linares",
+   "region": "Maule",
+   "lat": -35.8459,
+   "lon": -71.5947,
+   "cabecera": "Linares",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7403",
+   "nombre": "Longaví",
+   "region": "Maule",
+   "lat": -35.9658,
+   "lon": -71.6887,
+   "cabecera": "Longaví",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7201",
+   "nombre": "Cauquenes",
+   "region": "Maule",
+   "lat": -35.9663,
+   "lon": -72.3281,
+   "cabecera": "Cauquenes",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7405",
+   "nombre": "Retiro",
+   "region": "Maule",
+   "lat": -36.054,
+   "lon": -71.7612,
+   "cabecera": "Retiro",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "16202",
+   "nombre": "Cobquecura",
+   "region": "Ñuble",
+   "lat": -36.1326,
+   "lon": -72.7933,
+   "cabecera": "Cobquecura",
+   "origen": "capital"
+  },
+  {
+   "codigo": "7404",
+   "nombre": "Parral",
+   "region": "Maule",
+   "lat": -36.14,
+   "lon": -71.8264,
+   "cabecera": "Parral",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16303",
+   "nombre": "Ñiquén",
+   "region": "Ñuble",
+   "lat": -36.2809,
+   "lon": -71.8147,
+   "cabecera": "San Gregorio",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16201",
+   "nombre": "Quirihue",
+   "region": "Ñuble",
+   "lat": -36.2814,
+   "lon": -72.5429,
+   "cabecera": "Quirihue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16204",
+   "nombre": "Ninhue",
+   "region": "Ñuble",
+   "lat": -36.3969,
+   "lon": -72.4012,
+   "cabecera": "Ninhue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16301",
+   "nombre": "San Carlos",
+   "region": "Ñuble",
+   "lat": -36.4271,
+   "lon": -71.9574,
+   "cabecera": "San Carlos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16207",
+   "nombre": "Treguaco",
+   "region": "Ñuble",
+   "lat": -36.4319,
+   "lon": -72.6713,
+   "cabecera": "Treguaco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16203",
+   "nombre": "Coelemu",
+   "region": "Ñuble",
+   "lat": -36.4919,
+   "lon": -72.7051,
+   "cabecera": "Coelemu",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16305",
+   "nombre": "San Nicolás",
+   "region": "Ñuble",
+   "lat": -36.5029,
+   "lon": -72.2157,
+   "cabecera": "San Nicolás",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16205",
+   "nombre": "Portezuelo",
+   "region": "Ñuble",
+   "lat": -36.53,
+   "lon": -72.4283,
+   "cabecera": "Portezuelo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16304",
+   "nombre": "San Fabián",
+   "region": "Ñuble",
+   "lat": -36.5574,
+   "lon": -71.5507,
+   "cabecera": "San Fabián de Alico",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16206",
+   "nombre": "Ránquil",
+   "region": "Ñuble",
+   "lat": -36.6062,
+   "lon": -72.5362,
+   "cabecera": "Ñipas",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16101",
+   "nombre": "Chillán",
+   "region": "Ñuble",
+   "lat": -36.6067,
+   "lon": -72.0952,
+   "cabecera": "Chillán",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8111",
+   "nombre": "Tomé",
+   "region": "Biobío",
+   "lat": -36.6102,
+   "lon": -72.9548,
+   "cabecera": "Tomé",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16302",
+   "nombre": "Coihueco",
+   "region": "Ñuble",
+   "lat": -36.6285,
+   "lon": -71.8334,
+   "cabecera": "Coihueco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16103",
+   "nombre": "Chillán Viejo",
+   "region": "Ñuble",
+   "lat": -36.6296,
+   "lon": -72.1311,
+   "cabecera": "Chillán Viejo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16106",
+   "nombre": "Pinto",
+   "region": "Ñuble",
+   "lat": -36.7033,
+   "lon": -71.8916,
+   "cabecera": "Pinto",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8107",
+   "nombre": "Penco",
+   "region": "Biobío",
+   "lat": -36.737,
+   "lon": -72.9919,
+   "cabecera": "Penco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8110",
+   "nombre": "Talcahuano",
+   "region": "Biobío",
+   "lat": -36.7415,
+   "lon": -73.1067,
+   "cabecera": "Talcahuano",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16102",
+   "nombre": "Bulnes",
+   "region": "Ñuble",
+   "lat": -36.7429,
+   "lon": -72.2985,
+   "cabecera": "Bulnes",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16107",
+   "nombre": "Quillón",
+   "region": "Ñuble",
+   "lat": -36.7439,
+   "lon": -72.4689,
+   "cabecera": "Quillón",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8112",
+   "nombre": "Hualpén",
+   "region": "Biobío",
+   "lat": -36.7916,
+   "lon": -73.1029,
+   "cabecera": "Hualpén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16108",
+   "nombre": "San Ignacio",
+   "region": "Ñuble",
+   "lat": -36.8007,
+   "lon": -72.0315,
+   "cabecera": "San Ignacio",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8101",
+   "nombre": "Concepción",
+   "region": "Biobío",
+   "lat": -36.815,
+   "lon": -73.0353,
+   "cabecera": "Concepción",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8104",
+   "nombre": "Florida",
+   "region": "Biobío",
+   "lat": -36.8227,
+   "lon": -72.658,
+   "cabecera": "Florida",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8108",
+   "nombre": "San Pedro de la Paz",
+   "region": "Biobío",
+   "lat": -36.8566,
+   "lon": -73.1217,
+   "cabecera": "San Pedro de la Paz",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16104",
+   "nombre": "El Carmen",
+   "region": "Ñuble",
+   "lat": -36.8969,
+   "lon": -72.0217,
+   "cabecera": "El Carmen",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8103",
+   "nombre": "Chiguayante",
+   "region": "Biobío",
+   "lat": -36.9136,
+   "lon": -73.0256,
+   "cabecera": "Chiguayante",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8105",
+   "nombre": "Hualqui",
+   "region": "Biobío",
+   "lat": -36.9729,
+   "lon": -72.9403,
+   "cabecera": "Hualqui",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16105",
+   "nombre": "Pemuco",
+   "region": "Ñuble",
+   "lat": -36.9777,
+   "lon": -72.0966,
+   "cabecera": "Pemuco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8102",
+   "nombre": "Coronel",
+   "region": "Biobío",
+   "lat": -36.9932,
+   "lon": -73.1545,
+   "cabecera": "Coronel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8303",
+   "nombre": "Cabrero",
+   "region": "Biobío",
+   "lat": -37.0328,
+   "lon": -72.4005,
+   "cabecera": "Cabrero",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8106",
+   "nombre": "Lota",
+   "region": "Biobío",
+   "lat": -37.0915,
+   "lon": -73.1536,
+   "cabecera": "Lota",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8313",
+   "nombre": "Yumbel",
+   "region": "Biobío",
+   "lat": -37.0963,
+   "lon": -72.5615,
+   "cabecera": "Yumbel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "16109",
+   "nombre": "Yungay",
+   "region": "Ñuble",
+   "lat": -37.1223,
+   "lon": -72.014,
+   "cabecera": "Yungay",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8109",
+   "nombre": "Santa Juana",
+   "region": "Biobío",
+   "lat": -37.1685,
+   "lon": -72.943,
+   "cabecera": "Santa Juana",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8202",
+   "nombre": "Arauco",
+   "region": "Biobío",
+   "lat": -37.2476,
+   "lon": -73.3153,
+   "cabecera": "Arauco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8310",
+   "nombre": "San Rosendo",
+   "region": "Biobío",
+   "lat": -37.2623,
+   "lon": -72.726,
+   "cabecera": "San Rosendo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8304",
+   "nombre": "Laja",
+   "region": "Biobío",
+   "lat": -37.278,
+   "lon": -72.7116,
+   "cabecera": "La Laja",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8312",
+   "nombre": "Tucapel",
+   "region": "Biobío",
+   "lat": -37.2911,
+   "lon": -71.9511,
+   "cabecera": "Tucapel",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8302",
+   "nombre": "Antuco",
+   "region": "Biobío",
+   "lat": -37.3291,
+   "lon": -71.6728,
+   "cabecera": "Antuco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8301",
+   "nombre": "Los Ángeles",
+   "region": "Biobío",
+   "lat": -37.4674,
+   "lon": -72.3588,
+   "cabecera": "Los Ángeles",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8309",
+   "nombre": "Quilleco",
+   "region": "Biobío",
+   "lat": -37.4709,
+   "lon": -71.9808,
+   "cabecera": "Quilleco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8205",
+   "nombre": "Curanilahue",
+   "region": "Biobío",
+   "lat": -37.4769,
+   "lon": -73.3455,
+   "cabecera": "Curanilahue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8306",
+   "nombre": "Nacimiento",
+   "region": "Biobío",
+   "lat": -37.5007,
+   "lon": -72.6734,
+   "cabecera": "Nacimiento",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8307",
+   "nombre": "Negrete",
+   "region": "Biobío",
+   "lat": -37.5848,
+   "lon": -72.5301,
+   "cabecera": "Negrete",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8201",
+   "nombre": "Lebu",
+   "region": "Biobío",
+   "lat": -37.6064,
+   "lon": -73.6505,
+   "cabecera": "Lebu",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8206",
+   "nombre": "Los Álamos",
+   "region": "Biobío",
+   "lat": -37.6219,
+   "lon": -73.4324,
+   "cabecera": "Los Álamos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8311",
+   "nombre": "Santa Bárbara",
+   "region": "Biobío",
+   "lat": -37.6659,
+   "lon": -72.0203,
+   "cabecera": "Santa Bárbara",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9209",
+   "nombre": "Renaico",
+   "region": "La Araucanía",
+   "lat": -37.6741,
+   "lon": -72.5849,
+   "cabecera": "Renaico",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8308",
+   "nombre": "Quilaco",
+   "region": "Biobío",
+   "lat": -37.6844,
+   "lon": -72.0069,
+   "cabecera": "Quilaco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8305",
+   "nombre": "Mulchén",
+   "region": "Biobío",
+   "lat": -37.7236,
+   "lon": -72.2421,
+   "cabecera": "Mulchén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8203",
+   "nombre": "Cañete",
+   "region": "Biobío",
+   "lat": -37.7991,
+   "lon": -73.3943,
+   "cabecera": "Cañete",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9201",
+   "nombre": "Angol",
+   "region": "La Araucanía",
+   "lat": -37.8021,
+   "lon": -72.6976,
+   "cabecera": "Angol",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8314",
+   "nombre": "Alto Biobío",
+   "region": "Biobío",
+   "lat": -37.8799,
+   "lon": -71.6381,
+   "cabecera": "Ralco",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "9202",
+   "nombre": "Collipulli",
+   "region": "La Araucanía",
+   "lat": -37.9539,
+   "lon": -72.4336,
+   "cabecera": "Collipulli",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9206",
+   "nombre": "Los Sauces",
+   "region": "La Araucanía",
+   "lat": -37.9813,
+   "lon": -72.838,
+   "cabecera": "Los Sauces",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8204",
+   "nombre": "Contulmo",
+   "region": "Biobío",
+   "lat": -38.0154,
+   "lon": -73.2279,
+   "cabecera": "Contulmo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9208",
+   "nombre": "Purén",
+   "region": "La Araucanía",
+   "lat": -38.0338,
+   "lon": -73.0739,
+   "cabecera": "Purén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9204",
+   "nombre": "Ercilla",
+   "region": "La Araucanía",
+   "lat": -38.0643,
+   "lon": -72.3743,
+   "cabecera": "Ercilla",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9207",
+   "nombre": "Lumaco",
+   "region": "La Araucanía",
+   "lat": -38.1647,
+   "lon": -72.9064,
+   "cabecera": "Lumaco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9211",
+   "nombre": "Victoria",
+   "region": "La Araucanía",
+   "lat": -38.2324,
+   "lon": -72.3364,
+   "cabecera": "Victoria",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9210",
+   "nombre": "Traiguén",
+   "region": "La Araucanía",
+   "lat": -38.2499,
+   "lon": -72.6713,
+   "cabecera": "Traiguén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "8207",
+   "nombre": "Tirúa",
+   "region": "Biobío",
+   "lat": -38.34,
+   "lon": -73.4909,
+   "cabecera": "Tirúa",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9106",
+   "nombre": "Galvarino",
+   "region": "La Araucanía",
+   "lat": -38.4137,
+   "lon": -72.782,
+   "cabecera": "Galvarino",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9113",
+   "nombre": "Perquenco",
+   "region": "La Araucanía",
+   "lat": -38.4238,
+   "lon": -72.3779,
+   "cabecera": "Perquenco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9203",
+   "nombre": "Curacautín",
+   "region": "La Araucanía",
+   "lat": -38.4396,
+   "lon": -71.8875,
+   "cabecera": "Curacautín",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9205",
+   "nombre": "Lonquimay",
+   "region": "La Araucanía",
+   "lat": -38.4524,
+   "lon": -71.3701,
+   "cabecera": "Lonquimay",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9108",
+   "nombre": "Lautaro",
+   "region": "La Araucanía",
+   "lat": -38.5326,
+   "lon": -72.4325,
+   "cabecera": "Lautaro",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9121",
+   "nombre": "Cholchol",
+   "region": "La Araucanía",
+   "lat": -38.6012,
+   "lon": -72.8459,
+   "cabecera": "Cholchol",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9119",
+   "nombre": "Vilcún",
+   "region": "La Araucanía",
+   "lat": -38.6699,
+   "lon": -72.2217,
+   "cabecera": "Vilcún",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9102",
+   "nombre": "Carahue",
+   "region": "La Araucanía",
+   "lat": -38.711,
+   "lon": -73.1568,
+   "cabecera": "Carahue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9101",
+   "nombre": "Temuco",
+   "region": "La Araucanía",
+   "lat": -38.7288,
+   "lon": -72.6047,
+   "cabecera": "Temuco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9111",
+   "nombre": "Nueva Imperial",
+   "region": "La Araucanía",
+   "lat": -38.7434,
+   "lon": -72.9491,
+   "cabecera": "Nueva Imperial",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9112",
+   "nombre": "Padre Las Casas",
+   "region": "La Araucanía",
+   "lat": -38.7661,
+   "lon": -72.5938,
+   "cabecera": "Padre Las Casas",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9116",
+   "nombre": "Saavedra",
+   "region": "La Araucanía",
+   "lat": -38.79,
+   "lon": -73.3962,
+   "cabecera": "Puerto Saavedra",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9110",
+   "nombre": "Melipeuco",
+   "region": "La Araucanía",
+   "lat": -38.8517,
+   "lon": -71.6929,
+   "cabecera": "Melipeuco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9103",
+   "nombre": "Cunco",
+   "region": "La Araucanía",
+   "lat": -38.9351,
+   "lon": -72.0317,
+   "cabecera": "Cunco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9105",
+   "nombre": "Freire",
+   "region": "La Araucanía",
+   "lat": -38.9561,
+   "lon": -72.6265,
+   "cabecera": "Freire",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9114",
+   "nombre": "Pitrufquén",
+   "region": "La Araucanía",
+   "lat": -38.9864,
+   "lon": -72.642,
+   "cabecera": "Pitrufquén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9117",
+   "nombre": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "lat": -38.9946,
+   "lon": -73.0893,
+   "cabecera": "Teodoro Schmidt",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9107",
+   "nombre": "Gorbea",
+   "region": "La Araucanía",
+   "lat": -39.1006,
+   "lon": -72.6758,
+   "cabecera": "Gorbea",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9118",
+   "nombre": "Toltén",
+   "region": "La Araucanía",
+   "lat": -39.1786,
+   "lon": -73.1642,
+   "cabecera": "Nueva Toltén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9115",
+   "nombre": "Pucón",
+   "region": "La Araucanía",
+   "lat": -39.2817,
+   "lon": -71.9589,
+   "cabecera": "Pucón",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9120",
+   "nombre": "Villarrica",
+   "region": "La Araucanía",
+   "lat": -39.2931,
+   "lon": -72.2262,
+   "cabecera": "Villarrica",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9104",
+   "nombre": "Curarrehue",
+   "region": "La Araucanía",
+   "lat": -39.3617,
+   "lon": -71.5859,
+   "cabecera": "Curarrehue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "9109",
+   "nombre": "Loncoche",
+   "region": "La Araucanía",
+   "lat": -39.3683,
+   "lon": -72.6289,
+   "cabecera": "Loncoche",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14103",
+   "nombre": "Lanco",
+   "region": "Los Ríos",
+   "lat": -39.4513,
+   "lon": -72.7734,
+   "cabecera": "Lanco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14106",
+   "nombre": "Mariquina",
+   "region": "Los Ríos",
+   "lat": -39.5384,
+   "lon": -72.9606,
+   "cabecera": "San José de la Mariquina",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14108",
+   "nombre": "Panguipulli",
+   "region": "Los Ríos",
+   "lat": -39.643,
+   "lon": -72.3324,
+   "cabecera": "Panguipulli",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14105",
+   "nombre": "Máfil",
+   "region": "Los Ríos",
+   "lat": -39.6617,
+   "lon": -72.9503,
+   "cabecera": "Máfil",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14101",
+   "nombre": "Valdivia",
+   "region": "Los Ríos",
+   "lat": -39.8277,
+   "lon": -73.2281,
+   "cabecera": "Valdivia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14104",
+   "nombre": "Los Lagos",
+   "region": "Los Ríos",
+   "lat": -39.8632,
+   "lon": -72.8092,
+   "cabecera": "Los Lagos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14102",
+   "nombre": "Corral",
+   "region": "Los Ríos",
+   "lat": -39.8835,
+   "lon": -73.431,
+   "cabecera": "Corral",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14107",
+   "nombre": "Paillaco",
+   "region": "Los Ríos",
+   "lat": -40.0698,
+   "lon": -72.8699,
+   "cabecera": "Paillaco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14202",
+   "nombre": "Futrono",
+   "region": "Los Ríos",
+   "lat": -40.1291,
+   "lon": -72.3906,
+   "cabecera": "Futrono",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14201",
+   "nombre": "La Unión",
+   "region": "Los Ríos",
+   "lat": -40.2978,
+   "lon": -73.0755,
+   "cabecera": "La Unión",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14203",
+   "nombre": "Lago Ranco",
+   "region": "Los Ríos",
+   "lat": -40.3243,
+   "lon": -72.4815,
+   "cabecera": "Lago Ranco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "14204",
+   "nombre": "Río Bueno",
+   "region": "Los Ríos",
+   "lat": -40.3369,
+   "lon": -72.951,
+   "cabecera": "Río Bueno",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10307",
+   "nombre": "San Pablo",
+   "region": "Los Lagos",
+   "lat": -40.4123,
+   "lon": -73.0094,
+   "cabecera": "San Pablo",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10301",
+   "nombre": "Osorno",
+   "region": "Los Lagos",
+   "lat": -40.5781,
+   "lon": -73.1407,
+   "cabecera": "Osorno",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10306",
+   "nombre": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "lat": -40.6046,
+   "lon": -73.4691,
+   "cabecera": "Puaucho",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "10304",
+   "nombre": "Puyehue",
+   "region": "Los Lagos",
+   "lat": -40.6871,
+   "lon": -72.6011,
+   "cabecera": "Entre Lagos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10305",
+   "nombre": "Río Negro",
+   "region": "Los Lagos",
+   "lat": -40.7997,
+   "lon": -73.2161,
+   "cabecera": "Río Negro",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10303",
+   "nombre": "Purranque",
+   "region": "Los Lagos",
+   "lat": -40.9118,
+   "lon": -73.1586,
+   "cabecera": "Purranque",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10302",
+   "nombre": "Puerto Octay",
+   "region": "Los Lagos",
+   "lat": -40.973,
+   "lon": -72.8852,
+   "cabecera": "Puerto Octay",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10105",
+   "nombre": "Frutillar",
+   "region": "Los Lagos",
+   "lat": -41.1243,
+   "lon": -73.0479,
+   "cabecera": "Frutillar",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10104",
+   "nombre": "Fresia",
+   "region": "Los Lagos",
+   "lat": -41.1532,
+   "lon": -73.419,
+   "cabecera": "Fresia",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10107",
+   "nombre": "Llanquihue",
+   "region": "Los Lagos",
+   "lat": -41.2616,
+   "lon": -73.0043,
+   "cabecera": "Llanquihue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10109",
+   "nombre": "Puerto Varas",
+   "region": "Los Lagos",
+   "lat": -41.3235,
+   "lon": -72.977,
+   "cabecera": "Puerto Varas",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10106",
+   "nombre": "Los Muermos",
+   "region": "Los Lagos",
+   "lat": -41.3946,
+   "lon": -73.4614,
+   "cabecera": "Los Muermos",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10101",
+   "nombre": "Puerto Montt",
+   "region": "Los Lagos",
+   "lat": -41.4765,
+   "lon": -72.9671,
+   "cabecera": "Puerto Montt",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10103",
+   "nombre": "Cochamó",
+   "region": "Los Lagos",
+   "lat": -41.4915,
+   "lon": -72.3063,
+   "cabecera": "Cochamó",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "10108",
+   "nombre": "Maullín",
+   "region": "Los Lagos",
+   "lat": -41.6243,
+   "lon": -73.5977,
+   "cabecera": "Maullín",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10102",
+   "nombre": "Calbuco",
+   "region": "Los Lagos",
+   "lat": -41.7657,
+   "lon": -73.1454,
+   "cabecera": "Calbuco",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10202",
+   "nombre": "Ancud",
+   "region": "Los Lagos",
+   "lat": -41.8749,
+   "lon": -73.8139,
+   "cabecera": "Ancud",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10403",
+   "nombre": "Hualaihué",
+   "region": "Los Lagos",
+   "lat": -41.9613,
+   "lon": -72.47,
+   "cabecera": "Río Negro",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10209",
+   "nombre": "Quemchi",
+   "region": "Los Lagos",
+   "lat": -42.1452,
+   "lon": -73.4836,
+   "cabecera": "Quemchi",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10205",
+   "nombre": "Dalcahue",
+   "region": "Los Lagos",
+   "lat": -42.3726,
+   "lon": -73.6558,
+   "cabecera": "Dalcahue",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10204",
+   "nombre": "Curaco de Vélez",
+   "region": "Los Lagos",
+   "lat": -42.4391,
+   "lon": -73.5992,
+   "cabecera": "Curaco de Vélez",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10201",
+   "nombre": "Castro",
+   "region": "Los Lagos",
+   "lat": -42.4704,
+   "lon": -73.779,
+   "cabecera": "Castro",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10210",
+   "nombre": "Quinchao",
+   "region": "Los Lagos",
+   "lat": -42.4723,
+   "lon": -73.4905,
+   "cabecera": "Achao",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10206",
+   "nombre": "Puqueldón",
+   "region": "Los Lagos",
+   "lat": -42.6007,
+   "lon": -73.6734,
+   "cabecera": "Puqueldón",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "10203",
+   "nombre": "Chonchi",
+   "region": "Los Lagos",
+   "lat": -42.6235,
+   "lon": -73.7743,
+   "cabecera": "Chonchi",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10207",
+   "nombre": "Queilén",
+   "region": "Los Lagos",
+   "lat": -42.8867,
+   "lon": -73.4728,
+   "cabecera": "Queilén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10401",
+   "nombre": "Chaitén",
+   "region": "Los Lagos",
+   "lat": -42.9193,
+   "lon": -72.7076,
+   "cabecera": "Chaitén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10208",
+   "nombre": "Quellón",
+   "region": "Los Lagos",
+   "lat": -43.1189,
+   "lon": -73.6236,
+   "cabecera": "Quellón",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10402",
+   "nombre": "Futaleufú",
+   "region": "Los Lagos",
+   "lat": -43.1862,
+   "lon": -71.8661,
+   "cabecera": "Futaleufú",
+   "origen": "capital"
+  },
+  {
+   "codigo": "10404",
+   "nombre": "Palena",
+   "region": "Los Lagos",
+   "lat": -43.6181,
+   "lon": -71.801,
+   "cabecera": "Palena",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11203",
+   "nombre": "Guaitecas",
+   "region": "Aysén",
+   "lat": -43.8944,
+   "lon": -73.7414,
+   "cabecera": "Melinka",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11102",
+   "nombre": "Lago Verde",
+   "region": "Aysén",
+   "lat": -44.2402,
+   "lon": -71.8506,
+   "cabecera": "Lago Verde",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "11202",
+   "nombre": "Cisnes",
+   "region": "Aysén",
+   "lat": -44.7286,
+   "lon": -72.6795,
+   "cabecera": "Puerto Cisnes",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11201",
+   "nombre": "Aysén",
+   "region": "Aysén",
+   "lat": -45.4015,
+   "lon": -72.6895,
+   "cabecera": "Puerto Aysén",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11101",
+   "nombre": "Coyhaique",
+   "region": "Aysén",
+   "lat": -45.5795,
+   "lon": -72.0564,
+   "cabecera": "Coyhaique",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11402",
+   "nombre": "Río Ibáñez",
+   "region": "Aysén",
+   "lat": -46.2934,
+   "lon": -71.9374,
+   "cabecera": "Puerto Ibáñez",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "11401",
+   "nombre": "Chile Chico",
+   "region": "Aysén",
+   "lat": -46.5427,
+   "lon": -71.7246,
+   "cabecera": "Chile Chico",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11301",
+   "nombre": "Cochrane",
+   "region": "Aysén",
+   "lat": -47.2524,
+   "lon": -72.5719,
+   "cabecera": "Cochrane",
+   "origen": "capital"
+  },
+  {
+   "codigo": "11303",
+   "nombre": "Tortel",
+   "region": "Aysén",
+   "lat": -47.8,
+   "lon": -73.5377,
+   "cabecera": "Caleta Tortel",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "11302",
+   "nombre": "O'Higgins",
+   "region": "Aysén",
+   "lat": -48.4664,
+   "lon": -72.5598,
+   "cabecera": "Villa O'Higgins",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12402",
+   "nombre": "Torres del Paine",
+   "region": "Magallanes",
+   "lat": -51.2606,
+   "lon": -72.317,
+   "cabecera": "Cerro Castillo",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12401",
+   "nombre": "Natales",
+   "region": "Magallanes",
+   "lat": -51.7309,
+   "lon": -72.4919,
+   "cabecera": "Puerto Natales",
+   "origen": "capital"
+  },
+  {
+   "codigo": "12104",
+   "nombre": "San Gregorio",
+   "region": "Magallanes",
+   "lat": -52.3029,
+   "lon": -69.7029,
+   "cabecera": "Villa Punta Delgada",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12102",
+   "nombre": "Laguna Blanca",
+   "region": "Magallanes",
+   "lat": -52.4281,
+   "lon": -71.4064,
+   "cabecera": "Villa Tehuelches",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12302",
+   "nombre": "Primavera",
+   "region": "Magallanes",
+   "lat": -52.7758,
+   "lon": -69.2904,
+   "cabecera": "Cerro Sombrero",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12103",
+   "nombre": "Río Verde",
+   "region": "Magallanes",
+   "lat": -52.8481,
+   "lon": -72.4528,
+   "cabecera": "",
+   "origen": "centroide"
+  },
+  {
+   "codigo": "12101",
+   "nombre": "Punta Arenas",
+   "region": "Magallanes",
+   "lat": -53.15,
+   "lon": -70.9164,
+   "cabecera": "Punta Arenas",
+   "origen": "capital"
+  },
+  {
+   "codigo": "12301",
+   "nombre": "Porvenir",
+   "region": "Magallanes",
+   "lat": -53.2951,
+   "lon": -70.3639,
+   "cabecera": "Porvenir",
+   "origen": "capital"
+  },
+  {
+   "codigo": "12303",
+   "nombre": "Timaukel",
+   "region": "Magallanes",
+   "lat": -53.6661,
+   "lon": -69.6144,
+   "cabecera": "Cameron",
+   "origen": "entidad"
+  },
+  {
+   "codigo": "12201",
+   "nombre": "Cabo de Hornos",
+   "region": "Magallanes",
+   "lat": -54.9356,
+   "lon": -67.6046,
+   "cabecera": "Puerto Williams",
+   "origen": "capital"
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+/*
+ * Estilos comunes (mobile-first). Cada juego aporta sus colores como --juego-* (desde config.ts)
+ * y sus propios estilos en src/juego/estilos.css.
+ */
+
+:root {
+  color-scheme: light;
+  --fondo: #ffffff;
+  --superficie: #f4f5f7;
+  --texto: #1b1c1f;
+  --texto-suave: #55585f;
+  --borde: #c9ccd2;
+  --tecla: #dfe2e7;
+  --sombra: 0 8px 28px rgb(0 0 0 / 18%);
+
+  --acento: var(--juego-acento, #2346a8);
+  --correcto: var(--juego-correcto, #2f7d32);
+  --presente: var(--juego-presente, #9a6a00);
+  --ausente: var(--juego-ausente, #5f6368);
+
+  --lado-casilla: min(3.6rem, 17vw);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='claro']) {
+    color-scheme: dark;
+    --fondo: #121316;
+    --superficie: #1e2025;
+    --texto: #eceef2;
+    --texto-suave: #b4b8c0;
+    --borde: #4a4e57;
+    --tecla: #3a3d45;
+    --sombra: 0 8px 28px rgb(0 0 0 / 55%);
+  }
+}
+
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --fondo: #121316;
+  --superficie: #1e2025;
+  --texto: #eceef2;
+  --texto-suave: #b4b8c0;
+  --borde: #4a4e57;
+  --tecla: #3a3d45;
+  --sombra: 0 8px 28px rgb(0 0 0 / 55%);
+}
+
+/* Modo daltónico: verde → azul, amarillo → naranja (valores puestos por el núcleo). */
+:root[data-daltonico] {
+  --correcto: var(--dalt-correcto, #1d5fbf);
+  --presente: var(--dalt-presente, #b35400);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+body {
+  min-height: 100dvh;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 0 0.75rem calc(1rem + env(safe-area-inset-bottom));
+}
+
+:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 2px;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Cabecera ---------- */
+
+.cabecera {
+  display: grid;
+  /* El título usa el espacio libre y se achica en pantallas angostas (nombres largos, #número, DEV). */
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera-lado {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.cabecera-lado:last-child {
+  justify-content: flex-end;
+}
+
+.cabecera-titulo {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.cabecera h1 {
+  overflow: hidden;
+  margin: 0;
+  font-size: clamp(1.05rem, 4.8vw, 1.5rem);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.numero {
+  color: var(--texto-suave);
+  font-weight: 600;
+}
+
+.etiqueta-dev {
+  align-self: center;
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  background: #b3261e;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.boton-icono {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--texto);
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boton-icono:hover {
+  background: var(--superficie);
+}
+
+/* ---------- Zona de juego ---------- */
+
+.juego {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.antes {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.casilla {
+  display: grid;
+  place-items: center;
+  width: var(--lado-casilla);
+  height: var(--lado-casilla);
+  border: 2px solid var(--borde);
+  border-radius: 6px;
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.casilla[data-estado] {
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.casilla[data-estado='correcto'] {
+  background: var(--correcto);
+}
+
+.casilla[data-estado='presente'] {
+  background: var(--presente);
+}
+
+.casilla[data-estado='ausente'] {
+  background: var(--ausente);
+}
+
+/* ---------- Botones ---------- */
+
+.boton {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-principal {
+  display: block;
+  margin: 1rem auto 0;
+  min-width: 12rem;
+  border-color: transparent;
+  background: var(--acento);
+  color: #ffffff;
+}
+
+.boton-chico {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Diálogos ---------- */
+
+.dialogo {
+  width: min(28rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: var(--fondo);
+  color: var(--texto);
+  box-shadow: var(--sombra);
+}
+
+.dialogo::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.dialogo-contenido {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.dialogo-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.dialogo-cabecera h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.dialogo-cabecera h2:focus {
+  outline: none;
+}
+
+.dialogo-acciones {
+  text-align: center;
+}
+
+.resultado {
+  margin: 0.5rem 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.solucion {
+  margin: 0 0 0.5rem;
+  text-align: center;
+}
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+  text-align: center;
+}
+
+.dato-valor {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.dato-nombre {
+  display: block;
+  color: var(--texto-suave);
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
+
+.cuenta-titulo {
+  margin: 1.25rem 0 0;
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+.cuenta {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.nota {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.opciones {
+  margin: 1rem 0;
+  padding: 0;
+  border: 0;
+}
+
+.opciones legend {
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.opcion input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--acento);
+}
+
+.opcion-interruptor span {
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+}
+
+.opcion-interruptor small {
+  color: var(--texto-suave);
+  font-weight: 400;
+}
+
+/* ---------- Avisos ---------- */
+
+.aviso {
+  position: fixed;
+  top: 4.5rem;
+  left: 50%;
+  z-index: 30;
+  /* Sin "width", un elemento fijo con left: 50% solo usaría la mitad del ancho y se partiría en varias líneas. */
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: 0.6rem 1rem;
+  text-align: center;
+  border-radius: 8px;
+  background: var(--texto);
+  color: var(--fondo);
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -0.5rem);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+
+.aviso.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ---------- Modo DEV ---------- */
+
+.boton-dev {
+  position: fixed;
+  right: 0.75rem;
+  bottom: calc(0.75rem + env(safe-area-inset-bottom));
+  z-index: 20;
+  min-width: 3.5rem;
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: #b3261e;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 800;
+  box-shadow: var(--sombra);
+  cursor: pointer;
+}
+
+.panel-dev {
+  position: fixed;
+  right: 0.75rem;
+  bottom: calc(4rem + env(safe-area-inset-bottom));
+  z-index: 20;
+  width: min(22rem, calc(100vw - 1.5rem));
+  padding: 0.75rem;
+  border: 2px solid #b3261e;
+  border-radius: 12px;
+  background: var(--fondo);
+  box-shadow: var(--sombra);
+}
+
+.panel-dev[hidden] {
+  display: none;
+}
+
+.panel-dev h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.panel-dev-estado,
+.panel-dev-nota,
+.panel-dev-solucion {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+}
+
+.panel-dev-nota {
+  color: var(--texto-suave);
+}
+
+.panel-dev-solucion {
+  font-weight: 800;
+}
+
+.panel-dev-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.4rem 0;
+}
+
+.panel-dev input {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+}
+
+.panel-dev input[type='number'] {
+  width: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

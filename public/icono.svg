@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ícono genérico de la plantilla: reemplázalo por el de tu juego. -->
+  <rect width="64" height="64" rx="14" fill="#2346a8"/>
+  <rect x="10" y="10" width="20" height="20" rx="4" fill="#2f7d32"/>
+  <rect x="34" y="10" width="20" height="20" rx="4" fill="#9a6a00"/>
+  <rect x="10" y="34" width="20" height="20" rx="4" fill="#5f6368"/>
+  <rect x="34" y="34" width="20" height="20" rx="4" fill="#2f7d32"/>
+</svg>

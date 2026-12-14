@@ -1,0 +1,176 @@
+/* Estilos propios de "Norte a Sur". Los colores --correcto y --ausente vienen del núcleo (y del modo daltónico). */
+
+.juego {
+  justify-content: flex-start;
+}
+
+.nas-cabecera {
+  text-align: center;
+}
+
+.nas-dificultad {
+  margin: 0;
+  font-weight: 700;
+}
+
+.nas-region {
+  margin: 0.15rem 0 0;
+  color: var(--texto-suave);
+}
+
+.nas-contador {
+  margin: 0.25rem 0 0.5rem;
+  color: var(--texto-suave);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.nas-juego[hidden],
+.nas-final[hidden] {
+  display: none;
+}
+
+.polo {
+  margin: 0.35rem 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.columna {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 24rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.tarjeta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 3.25rem;
+  padding: 0.5rem 0.9rem;
+  border: 2px solid var(--borde);
+  border-radius: 12px;
+  background: var(--superficie);
+  color: var(--texto);
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  /* Al arrastrar con el dedo, la página no se desplaza. */
+  touch-action: none;
+}
+
+.tarjeta-icono {
+  color: var(--texto-suave);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.tarjeta[data-estado] {
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.tarjeta[data-estado] .tarjeta-icono {
+  color: #ffffff;
+}
+
+.tarjeta[data-estado='correcto'] {
+  background: var(--correcto);
+}
+
+.tarjeta[data-estado='ausente'] {
+  background: var(--ausente);
+}
+
+.tarjeta.fija {
+  cursor: default;
+  /* Las fijas no se arrastran: se puede desplazar la página tocándolas. */
+  touch-action: auto;
+}
+
+.columna.ordenando .tarjeta:not(.arrastrando) {
+  transition: transform 0.15s ease;
+}
+
+.tarjeta.arrastrando {
+  z-index: 2;
+  cursor: grabbing;
+  box-shadow: var(--sombra);
+}
+
+.nas-comprobar {
+  margin-top: 0.75rem;
+}
+
+/* ---------- Final ---------- */
+
+.nas-final h2 {
+  margin: 0.5rem 0 0;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.nas-solucion {
+  width: 100%;
+  max-width: 24rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.nas-solucion-comuna {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0.9rem;
+  border-radius: 12px;
+  background: var(--superficie);
+}
+
+.nas-solucion-comuna strong {
+  font-size: 1.1rem;
+}
+
+.nas-solucion-comuna span {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.nas-tramo {
+  margin: 0.2rem 0;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Tutorial ---------- */
+
+.ejemplo {
+  margin: 0.75rem 0;
+}
+
+.columna-ejemplo .tarjeta {
+  cursor: default;
+}
+
+.ejemplo p {
+  margin: 0.4rem 0 0;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .columna.ordenando .tarjeta:not(.arrastrando) {
+    transition: none;
+  }
+}
