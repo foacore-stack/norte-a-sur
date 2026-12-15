@@ -11,6 +11,11 @@ export interface Comuna {
   /** Ciudad o pueblo sede de la comuna; vacío si se usó el centro del polígono comunal. */
   cabecera: string;
   origen: string;
+  provincia: string;
+  /** Habitantes según el Censo 2017. */
+  poblacion: number;
+  /** Superficie en km². */
+  superficie: number;
 }
 
 /** Ordenadas de norte a sur. */

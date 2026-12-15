@@ -6,24 +6,29 @@ Está hecho con la plantilla de juegos diarios (`plantilla-daily`): Vite + TypeS
 
 ## Cómo se juega
 
-- Hay **4 intentos**. Después de cada uno, las tarjetas que están en su lugar se marcan en verde 🟩 y quedan fijas. Las que están mal se marcan en rojo 🟥.
+- Hay **6 intentos**. Después de cada uno, cada tarjeta se marca así:
+  - 🟩 verde: está en su lugar y queda fija;
+  - 🟨 amarillo: está a un solo lugar de donde va, arriba o abajo;
+  - 🟥 rojo: está más lejos.
+- Si se mueve una tarjeta ya probada, una etiqueta de color recuerda en qué lugar estaba.
+- Cada tarjeta trae **pistas**: la población y la superficie se ven siempre. La región aparece tras el intento 2 y la provincia, tras el 4. En el desafío regional la región ya se conoce, así que la provincia aparece tras el intento 2.
 - Se ordena por la **latitud de la cabecera comunal**: la ciudad o el pueblo donde está la municipalidad.
 - Al terminar se muestra el orden correcto. Cada comuna aparece con su región y la distancia en km hasta la siguiente, en línea recta (fórmula del haversine).
 - Al compartir, cada fila es una posición de norte a sur y cada columna, un intento:
 
   ```
-  Norte a Sur #12 · 3/4
+  Norte a Sur #12 · 3/6
   ⬆️ Norte
+  🟨🟩🟩
+  🟥🟨🟩
+  🟨🟨🟩
+  🟨🟩🟩
+  🟩🟩🟩
   🟥🟩🟩
-  🟩🟩🟩
-  🟥🟥🟩
-  🟩🟩🟩
-  🟩🟩🟩
-  🟥🟥🟩
   ⬇️ Sur
   ```
 
-  Si se pierde, el marcador es `X/4`.
+  Si se pierde, el marcador es `X/6`.
 
 ## Dificultad por día de la semana
 
@@ -76,7 +81,8 @@ Cada comuna tiene:
 - región;
 - latitud y longitud;
 - nombre de la cabecera;
-- de dónde salió la coordenada.
+- de dónde salió la coordenada;
+- provincia, población (Censo 2017) y superficie en km², que se usan como pistas.
 
 ### Fuente
 
@@ -84,7 +90,7 @@ Cada comuna tiene:
 
 | Capa | Qué aporta |
 |---|---|
-| `Comuna_Densid_Superficie` | La lista oficial de comunas, con código y región. Trae 345: todas menos Antártica. |
+| `Comuna_Densid_Superficie` | La lista oficial de comunas, con código, región, provincia, población y superficie. Trae 345: todas menos Antártica. |
 | `Ciudades_2017` y `Pueblos_2017` | Entidades urbanas. El campo `TIPO` marca si son capital comunal, provincial o regional. |
 | `Aldeas_2017` y `Caserios_2017` | Entidades rurales. |
 

@@ -161,30 +161,39 @@ export function arrancar<P, E>(juego: JuegoDiario<P, E>, raiz: HTMLElement | nul
   function pintarEstadisticas(): void {
     const partida = leerPartida(almacen.leer(), activo.clave, activo.firma);
     const contenido: Node[] = [];
+    dialogoEstadisticas.titular(partida?.terminado ? 'Resultado' : 'Estadísticas');
     if (partida?.terminado) {
       contenido.push(
-        el('p', { class: 'resultado' }, partida.gano ? '¡Ganaste!' : 'Esta vez no', partida.marcador ? ` · ${partida.marcador}` : ''),
+        el(
+          'div',
+          { class: 'veredicto', 'data-resultado': partida.gano ? 'gano' : 'perdio' },
+          el('strong', {}, partida.gano ? '🎉 ¡Ganaste!' : '😞 Perdiste'),
+          el('span', {}, partida.gano ? `Resultado: ${partida.marcador}` : 'Esta vez no salió. ¡Mañana hay otro!'),
+        ),
       );
       if (!partida.gano) contenido.push(el('p', { class: 'solucion' }, `La solución era: ${juego.solucion(activo.puzzle)}`));
     }
+    // Compartir va antes de las estadísticas: primero lo de hoy, después el historial.
+    if (partida?.terminado) contenido.push(botonPrincipal('Compartir', () => void compartir()));
     if (dev) {
       contenido.push(el('p', { class: 'nota' }, 'Modo DEV: no se guardan estadísticas ni racha.'));
     } else if (activo.numero !== null) {
       const e = estadisticas(almacen.leer().partidas, activo.numero, criterio);
       const dato = (valor: number | string, nombre: string) =>
         el('div', { class: 'dato' }, el('span', { class: 'dato-valor' }, String(valor)), el('span', { class: 'dato-nombre' }, nombre));
+      if (partida?.terminado) contenido.push(el('h3', { class: 'datos-titulo' }, 'Tu historial'));
       contenido.push(
         el(
           'div',
           { class: 'datos' },
-          dato(e.jugadas, 'Jugadas'),
-          dato(`${e.porcentajeGanadas}%`, 'Ganadas'),
+          dato(e.jugadas, 'Días jugados'),
+          dato(`${e.porcentajeGanadas}%`, 'Ganados'),
           dato(e.rachaActual, 'Racha actual'),
-          dato(e.rachaMaxima, 'Racha máxima'),
+          dato(e.rachaMaxima, 'Mejor racha'),
         ),
+        el('p', { class: 'nota' }, criterio === 'ganar' ? 'Racha: días seguidos ganando.' : 'Racha: días seguidos jugando.'),
       );
     }
-    if (partida?.terminado) contenido.push(botonPrincipal('Compartir', () => void compartir()));
     if (activo.esHoy || activo.numero === null || dev) {
       contenido.push(
         el('p', { class: 'cuenta-titulo' }, 'Próximo puzzle en'),
@@ -257,7 +266,12 @@ export function arrancar<P, E>(juego: JuegoDiario<P, E>, raiz: HTMLElement | nul
     const actual = activo;
     const partida = leerPartida(almacen.leer(), actual.clave, actual.firma);
     const estado = partida && juego.esEstado(partida.estado) ? partida.estado : juego.estadoInicial(actual.puzzle);
-    terminado = juego.resultado(actual.puzzle, estado).terminado;
+    const r = juego.resultado(actual.puzzle, estado);
+    terminado = r.terminado;
+    // Si las reglas cambiaron (p. ej. más intentos), una partida guardada como terminada puede seguir.
+    if (partida && partida.terminado !== terminado) {
+      almacen.guardar(guardarPartida(almacen.leer(), actual.clave, { ...partida, estado, ...r }));
+    }
 
     limpiar = juego.pantalla(zona, {
       puzzle: actual.puzzle,

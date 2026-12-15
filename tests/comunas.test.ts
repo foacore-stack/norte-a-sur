@@ -70,6 +70,19 @@ describe('comunas.json', () => {
     expect(buscar('Punta Arenas')?.lat).toBeCloseTo(-53.15, 1);
   });
 
+  it('datos de las pistas: completos y coherentes con el Censo 2017', () => {
+    for (const c of comunas) {
+      expect(c.provincia, c.nombre).not.toBe('');
+      expect(c.poblacion, c.nombre).toBeGreaterThan(0);
+      expect(c.superficie, c.nombre).toBeGreaterThan(0);
+    }
+    expect(new Set(comunas.map((c) => c.provincia)).size).toBe(55); // 56 menos la provincia de Isla de Pascua
+    // El Censo 2017 contó 17.574.003 personas en todo el país.
+    const total = comunas.reduce((suma, c) => suma + c.poblacion, 0);
+    expect(total).toBeGreaterThan(17_550_000);
+    expect(total).toBeLessThan(17_574_003);
+  });
+
   it('cita la fuente', () => {
     expect(datos.fuente).toMatch(/INE/);
   });

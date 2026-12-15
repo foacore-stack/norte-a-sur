@@ -7,7 +7,7 @@ import { config } from './config';
 import { COMUNAS, comuna, existeComuna, type Comuna } from './datos';
 
 export const CANTIDAD = 6;
-export const INTENTOS = 4;
+export const INTENTOS = 6;
 /** Separación mínima en latitud entre dos comunas del mismo día (0,10° ≈ 11 km), para que el orden no sea ambiguo. */
 export const UMBRAL = 0.1;
 
@@ -126,6 +126,32 @@ export function marcas(p: Puzzle, orden: readonly string[]): boolean[] {
   return orden.map((c, i) => c === correcto[i]);
 }
 
+/** "presente" = a un solo lugar (arriba o abajo) de su posición correcta. */
+export type Marca = 'correcto' | 'presente' | 'ausente';
+
+export function estados(p: Puzzle, orden: readonly string[]): Marca[] {
+  const correcto = ordenCorrecto(p);
+  return orden.map((c, i) => {
+    const distancia = Math.abs(correcto.indexOf(c) - i);
+    return distancia === 0 ? 'correcto' : distancia === 1 ? 'presente' : 'ausente';
+  });
+}
+
+export interface Pista {
+  nombre: 'región' | 'provincia';
+  /** Se muestra después de este número de intentos. */
+  tras: number;
+}
+
+/** Pistas que se van abriendo (población y superficie se ven siempre). En el desafío regional la región ya se sabe. */
+export const pistas = (p: Puzzle): Pista[] =>
+  p.region
+    ? [{ nombre: 'provincia', tras: 2 }]
+    : [
+        { nombre: 'región', tras: 2 },
+        { nombre: 'provincia', tras: 4 },
+      ];
+
 /** Posiciones que ya se acertaron en algún intento: quedan fijas. */
 export function fijas(p: Puzzle, e: Estado): Set<number> {
   const resultado = new Set<number>();
@@ -187,8 +213,8 @@ export function esEstado(valor: unknown): valor is Estado {
 
 /** Filas = posiciones de norte a sur; columnas = intentos. No revela las comunas. */
 export function emojis(p: Puzzle, e: Estado, em: EmojisResultado): string {
-  const porIntento = e.intentos.map((intento) => marcas(p, intento));
-  const filas = Array.from({ length: CANTIDAD }, (_, i) => porIntento.map((m) => (m[i] ? em.correcto : em.ausente)).join(''));
+  const porIntento = e.intentos.map((intento) => estados(p, intento));
+  const filas = Array.from({ length: CANTIDAD }, (_, i) => porIntento.map((m) => em[m[i]!]).join(''));
   return ['⬆️ Norte', ...filas, '⬇️ Sur'].join('\n');
 }
 

@@ -15,15 +15,18 @@ export const config: ConfigJuego = {
     correcto: '#2f7d32',
     ausente: '#b3261e',
   },
-  // Este juego no usa "presente": solo hay posición correcta (🟩) o incorrecta (🟥).
+  // "presente" (🟨) = a un lugar de su posición. Su color está en estilos.css: lleva texto oscuro, no blanco.
   emojis: { correcto: '🟩', presente: '🟨', ausente: '🟥' },
   tutorial: {
     parrafos: [
-      'Cada día hay 6 comunas de Chile. Arrástralas para ordenarlas de norte a sur y toca «Comprobar».',
-      'Tienes 4 intentos. Después de cada uno, las comunas en su lugar se marcan en verde y quedan fijas; las que están mal, en rojo.',
-      'Se ordena según la latitud de la cabecera comunal (la ciudad o pueblo sede de la comuna).',
-      'La dificultad sube durante la semana: el lunes las comunas están muy separadas y el viernes muy cercanas. El fin de semana es un desafío regional, con las 6 comunas de una misma región.',
-      'También puedes mover una comuna con el teclado: selecciónala y usa las flechas ↑ y ↓.',
+      'Arrastra las 6 comunas del día para ordenarlas de norte a sur y toca «Comprobar». Tienes 6 intentos.',
+      '✓ Verde: está en su lugar y queda fija.',
+      '↕ Amarillo (naranja en modo daltónico): le falta un solo lugar, hacia arriba o hacia abajo.',
+      '✗ Rojo: está más lejos.',
+      'Si mueves una comuna ya probada, una etiqueta de color te recuerda en qué lugar estaba.',
+      '💡 Pistas: siempre ves los habitantes y la superficie. Tras el intento 2 aparece la región y tras el 4, la provincia.',
+      'De lunes a viernes las comunas están cada vez más cerca. El fin de semana son todas de una misma región, y la provincia aparece tras el intento 2.',
+      'Cuenta la latitud de la cabecera comunal (la ciudad o pueblo sede). Con teclado: selecciona una comuna y usa ↑ y ↓.',
     ],
   },
   racha: 'ganar',

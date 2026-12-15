@@ -11,11 +11,13 @@ import {
   DIFICULTADES,
   diaDelPuzzle,
   distanciaKm,
+  estados,
   fijas,
   INTENTOS,
   marcas,
   mover,
   ordenCorrecto,
+  pistas,
   REGIONES_DESAFIO,
   UMBRAL,
   yaProbado,
@@ -86,6 +88,29 @@ describe('jugar', () => {
     expect([...fijas(puzzle, e)].sort()).toEqual([1, 3, 4]);
   });
 
+  it('estados: amarillo solo si está a un lugar de su posición', () => {
+    expect(estados(puzzle, [B, A, C, F, D, E])).toEqual(['presente', 'presente', 'correcto', 'ausente', 'presente', 'presente']);
+    expect(estados(puzzle, [A, B, C, D, E, F])).toEqual(Array(CANTIDAD).fill('correcto'));
+  });
+
+  it('una amarilla no queda fija', () => {
+    const e = comprobar(puzzle, con([B, A, C, F, D, E]));
+    expect([...fijas(puzzle, e)]).toEqual([2]);
+  });
+
+  it('pistas: la región se abre antes que la provincia; en el desafío regional ya se conoce', () => {
+    expect(pistas(puzzle).map((x) => x.nombre)).toEqual(['región', 'provincia']);
+    expect(pistas({ ...puzzle, dia: 6, region: 'Maule' }).map((x) => x.nombre)).toEqual(['provincia']);
+    expect(pistas(puzzle).every((x) => x.tras < INTENTOS)).toBe(true);
+  });
+
+  it('una partida perdida con los 4 intentos de antes puede seguir', () => {
+    const malo = [C, B, F, D, E, A];
+    const vieja = con(malo, malo, malo, malo, malo);
+    expect(juego.esEstado(vieja)).toBe(true);
+    expect(juego.resultado(puzzle, vieja).terminado).toBe(false);
+  });
+
   it('mover salta las fijas y no las mueve', () => {
     const e = comprobar(puzzle, con([C, B, F, D, E, A]));
     // Libres: posiciones 0, 2 y 5 (C, F, A). Llevar A (5) al primer lugar.
@@ -107,21 +132,20 @@ describe('jugar', () => {
     expect(comprobar(puzzle, movidaTrasGanar)).toBe(movidaTrasGanar);
   });
 
-  it('resultado: 3/4 al ganar en el tercero y X/4 al perder', () => {
+  it('resultado: 3/6 al ganar en el tercero y X/6 al perder', () => {
     const malo = [C, B, F, D, E, A];
     expect(juego.resultado(puzzle, con(malo))).toEqual({ terminado: false, gano: false, marcador: '' });
     const ganada = con([A, B, C, D, E, F], malo, [A, B, F, D, E, C], [A, B, C, D, E, F]);
-    expect(juego.resultado(puzzle, ganada)).toEqual({ terminado: true, gano: true, marcador: '3/4' });
-    const perdida = con(malo, malo, malo, malo, malo);
-    perdida.intentos.length = INTENTOS;
-    expect(juego.resultado(puzzle, perdida)).toEqual({ terminado: true, gano: false, marcador: 'X/4' });
+    expect(juego.resultado(puzzle, ganada)).toEqual({ terminado: true, gano: true, marcador: '3/6' });
+    const perdida = con(malo, ...Array.from({ length: 6 }, () => malo));
+    expect(juego.resultado(puzzle, perdida)).toEqual({ terminado: true, gano: false, marcador: 'X/6' });
   });
 
   it('compartir: filas = posiciones de norte a sur, columnas = intentos', () => {
-    const e = con([A, B, C, D, E, F], [C, B, F, D, E, A], [A, B, F, D, E, C], [A, B, C, D, E, F]);
+    const e = con([A, B, C, D, E, F], [B, F, D, C, E, A], [A, C, B, D, E, F], [A, B, C, D, E, F]);
     const r = juego.resultado(puzzle, e);
     const texto = textoCompartir({ nombre: 'Norte a Sur', numero: 12, marcador: r.marcador, emojis: juego.emojis(puzzle, e, EMOJIS) });
-    expect(texto).toBe(['Norte a Sur #12 · 3/4', '⬆️ Norte', '🟥🟩🟩', '🟩🟩🟩', '🟥🟥🟩', '🟩🟩🟩', '🟩🟩🟩', '🟥🟥🟩', '⬇️ Sur'].join('\n'));
+    expect(texto).toBe(['Norte a Sur #12 · 3/6', '⬆️ Norte', '🟨🟩🟩', '🟥🟨🟩', '🟨🟨🟩', '🟨🟩🟩', '🟩🟩🟩', '🟥🟩🟩', '⬇️ Sur'].join('\n'));
   });
 
   it('esEstado valida lo guardado', () => {

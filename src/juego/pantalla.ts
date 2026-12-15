@@ -5,40 +5,76 @@
 
 import type { ContextoPantalla } from '../core/tipos';
 import { el } from '../core/ui/dom';
-import { comuna } from './datos';
+import { comuna, type Comuna } from './datos';
 import {
   CANTIDAD,
   comprobar,
   dificultad,
   distanciaKm,
+  estados,
   fijas,
   INTENTOS,
-  marcas,
   mover,
   ordenCorrecto,
+  pistas,
   resultado,
   yaProbado,
   type Estado,
+  type Marca,
   type Puzzle,
 } from './logica';
 
 const km = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 0 });
 
-/** Ejemplo para el tutorial: una tarjeta fija (verde) y dos por mover (rojas). */
+const ICONOS: Record<Marca, string> = { correcto: '✓', presente: '↕', ausente: '✗' };
+const DETALLES: Record<Marca, string> = {
+  correcto: 'en su lugar (fija)',
+  presente: 'a un lugar de donde va',
+  ausente: 'a más de un lugar de donde va',
+};
+
+/** Qué significa cada color. Los íconos son los mismos de las tarjetas. */
+function leyenda(): HTMLElement {
+  const item = (marca: Marca, texto: string) =>
+    el('li', {}, el('span', { class: 'etiqueta', 'data-estado': marca, 'aria-hidden': 'true' }, ICONOS[marca]), texto);
+  return el(
+    'ul',
+    { class: 'nas-leyenda', 'aria-label': 'Significado de los colores' },
+    item('correcto', 'En su lugar'),
+    item('presente', 'A un lugar'),
+    item('ausente', 'Más lejos'),
+  );
+}
+
+/** Datos de la comuna que se muestran como pista según los intentos hechos. */
+function textosPista(p: Puzzle, c: Comuna, intentos: number): string[] {
+  const abiertas = pistas(p).filter((x) => intentos >= x.tras);
+  const lugar = abiertas.map((x) => (x.nombre === 'región' ? `Región: ${c.region}` : `Prov.: ${c.provincia}`)).join(' · ');
+  return [`${km.format(c.poblacion)} hab. · ${km.format(c.superficie)} km²`, lugar].filter(Boolean);
+}
+
+/** Ejemplo para el tutorial: una tarjeta verde, una roja y dos amarillas. */
 export function ejemploTutorial(): Node {
-  const tarjeta = (nombre: string, estado: 'correcto' | 'ausente', icono: string) =>
-    el('li', { class: 'tarjeta', 'data-estado': estado }, el('span', { class: 'tarjeta-nombre' }, nombre), el('span', { class: 'tarjeta-icono', 'aria-hidden': 'true' }, icono));
+  const tarjeta = (nombre: string, marca: Marca) =>
+    el(
+      'li',
+      { class: 'tarjeta', 'data-estado': marca, 'aria-label': `${nombre}, ${DETALLES[marca]}` },
+      el('span', { class: 'tarjeta-nombre' }, nombre),
+      el('span', { class: 'tarjeta-icono', 'aria-hidden': 'true' }, ICONOS[marca]),
+    );
   return el(
     'div',
     { class: 'ejemplo' },
+    el('p', { class: 'ejemplo-titulo' }, 'Ejemplo'),
     el(
       'ol',
       { class: 'columna columna-ejemplo', 'aria-label': 'Ejemplo después de comprobar' },
-      tarjeta('Iquique', 'correcto', '✓'),
-      tarjeta('Temuco', 'ausente', '✗'),
-      tarjeta('Copiapó', 'ausente', '✗'),
+      tarjeta('Iquique', 'correcto'),
+      tarjeta('Temuco', 'ausente'),
+      tarjeta('Copiapó', 'presente'),
+      tarjeta('Valparaíso', 'presente'),
     ),
-    el('p', {}, el('small', {}, 'Iquique quedó fija en su lugar. Temuco y Copiapó están al revés: hay que cambiarlas.')),
+    el('p', {}, el('small', {}, 'Iquique ya está en su lugar. Temuco va al final: al bajarla, Copiapó y Valparaíso suben un lugar y todo queda en orden.')),
   );
 }
 
@@ -68,9 +104,12 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
   const ayuda = el('p', { id: 'nas-ayuda', class: 'sr' }, 'Arrastra las comunas, o selecciónalas y usa las flechas arriba y abajo para moverlas.');
   const boton = el('button', { type: 'button', class: 'boton boton-principal nas-comprobar' }, 'Comprobar');
   const anuncio = el('p', { class: 'sr', 'aria-live': 'polite' });
+  const proxima = el('p', { class: 'nas-proxima' });
   const juego = el(
     'div',
     { class: 'nas-juego' },
+    proxima,
+    leyenda(),
     el('p', { class: 'polo', 'aria-hidden': 'true' }, '⬆️ NORTE'),
     lista,
     el('p', { class: 'polo', 'aria-hidden': 'true' }, '⬇️ SUR'),
@@ -99,16 +138,27 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
       return;
     }
     const fija = fijas(p, estado);
-    const probado = yaProbado(estado);
-    const ultimas = probado ? marcas(p, estado.orden) : [];
-    contador.textContent = `Intento ${estado.intentos.length + 1} de ${INTENTOS}`;
+    const hechos = estado.intentos.length;
+    const ultimo = estado.intentos.at(-1) ?? [];
+    const ultimas = estados(p, ultimo);
+    contador.textContent = `Intento ${hechos + 1} de ${INTENTOS}`;
+    const pista = pistas(p).find((x) => x.tras > hechos);
+    const faltan = pista ? pista.tras - hechos : 0;
+    proxima.textContent = pista
+      ? `💡 Próxima pista: la ${pista.nombre}, en ${faltan} ${faltan === 1 ? 'intento' : 'intentos'}`
+      : '💡 Ya tienes todas las pistas';
 
     lista.replaceChildren(
       ...estado.orden.map((codigo, i) => {
         const c = comuna(codigo);
         const esFija = fija.has(i);
-        const marca = esFija ? 'correcto' : probado && ultimas[i] === false ? 'ausente' : undefined;
-        const detalle = esFija ? ', en su lugar (fija)' : marca === 'ausente' ? ', no está en su lugar' : '';
+        // La marca vale para el lugar en que se probó: si la tarjeta se movió, queda como etiqueta con ese lugar.
+        const antes = ultimo.indexOf(codigo);
+        const marcaAntes = ultimas[antes];
+        const marca: Marca | undefined = esFija ? 'correcto' : antes === i ? marcaAntes : undefined;
+        const movida = !marca && marcaAntes ? marcaAntes : undefined;
+        const datos = textosPista(p, c, hechos);
+        const detalle = marca ? `, ${DETALLES[marca]}` : movida ? `, en la posición ${antes + 1} estaba ${DETALLES[movida]}` : '';
         return el(
           'li',
           {
@@ -116,10 +166,16 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
             'data-indice': String(i),
             'data-estado': marca,
             tabindex: '0',
-            'aria-label': `${c.nombre}, posición ${i + 1} de ${CANTIDAD}${detalle}`,
+            'aria-label': `${c.nombre}, posición ${i + 1} de ${CANTIDAD}${detalle}. ${datos.join('. ')}`,
           },
-          el('span', { class: 'tarjeta-nombre' }, c.nombre),
-          el('span', { class: 'tarjeta-icono', 'aria-hidden': 'true' }, esFija ? '✓' : marca === 'ausente' ? '✗' : '⠿'),
+          el(
+            'div',
+            { class: 'tarjeta-texto' },
+            el('span', { class: 'tarjeta-nombre' }, c.nombre),
+            ...datos.map((texto) => el('span', { class: 'tarjeta-pista' }, texto)),
+          ),
+          movida ? el('span', { class: 'etiqueta', 'data-estado': movida, 'aria-hidden': 'true' }, `${ICONOS[movida]} ${antes + 1}.º`) : null,
+          el('span', { class: 'tarjeta-icono', 'aria-hidden': 'true' }, marca ? ICONOS[marca] : '⠿'),
         );
       }),
     );
@@ -128,9 +184,23 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
   function pintarFinal(): void {
     juego.hidden = true;
     const r = resultado(p, estado);
-    contador.textContent = r.gano ? `¡Lo lograste en ${estado.intentos.length} de ${INTENTOS}!` : 'Se acabaron los intentos';
+    contador.hidden = true;
     const correctas = ordenCorrecto(p).map(comuna);
+    const acertadas = fijas(p, estado);
+    const usados = estado.intentos.length;
     final.replaceChildren(
+      el(
+        'div',
+        { class: 'veredicto', 'data-resultado': r.gano ? 'gano' : 'perdio' },
+        el('strong', {}, r.gano ? '🎉 ¡Ganaste!' : '😞 Perdiste'),
+        el(
+          'span',
+          {},
+          r.gano
+            ? `Ordenaste las ${CANTIDAD} comunas en ${usados} ${usados === 1 ? 'intento' : 'intentos'}.`
+            : `Se acabaron los ${INTENTOS} intentos. Acertaste ${acertadas.size} de ${CANTIDAD}.`,
+        ),
+      ),
       el('h2', { id: 'nas-final-titulo' }, 'Orden correcto'),
       el('p', { class: 'polo', 'aria-hidden': 'true' }, '⬆️ NORTE'),
       el(
@@ -144,7 +214,7 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
             el(
               'div',
               { class: 'nas-solucion-comuna' },
-              el('strong', {}, c.nombre),
+              el('strong', {}, c.nombre, r.gano ? null : acertadas.has(i) ? ' ✅' : ' ❌'),
               el('span', {}, c.region + (c.cabecera && c.cabecera !== c.nombre ? ` · cabecera: ${c.cabecera}` : '')),
             ),
             siguiente ? el('p', { class: 'nas-tramo' }, `↓ ${km.format(distanciaKm(c, siguiente))} km hasta ${siguiente.nombre}`) : null,
@@ -172,8 +242,16 @@ export function pantalla(contenedor: HTMLElement, ctx: ContextoPantalla<Puzzle, 
     }
     guardar(comprobar(p, estado));
     pintar();
-    const enSuLugar = marcas(p, estado.intentos.at(-1) ?? []).filter(Boolean).length;
-    if (!resultado(p, estado).terminado) anunciar(`${enSuLugar} de ${CANTIDAD} en su lugar`);
+    const r = resultado(p, estado);
+    if (r.terminado) {
+      anunciar(r.gano ? '¡Ganaste!' : 'Perdiste: se acabaron los intentos');
+      return;
+    }
+    const ultimas = estados(p, estado.intentos.at(-1) ?? []);
+    const cuantas = (marca: Marca) => ultimas.filter((m) => m === marca).length;
+    const nueva = pistas(p).find((x) => x.tras === estado.intentos.length);
+    if (nueva) ctx.avisar(`💡 Nueva pista: la ${nueva.nombre} de cada comuna`);
+    anunciar(`${cuantas('correcto')} en su lugar, ${cuantas('presente')} a un lugar`);
   });
 
   // ---------- Teclado: flechas ↑ y ↓ sobre una tarjeta ----------

@@ -137,7 +137,7 @@ function punto(r: Registro, que: string): { lat: number; lon: number } {
 }
 
 async function principal(): Promise<void> {
-  const comunas = await consultar('Comuna_Densid_Superficie', '1=1', 'COMUNA,NOM_COMUNA,REGION');
+  const comunas = await consultar('Comuna_Densid_Superficie', '1=1', 'COMUNA,NOM_COMUNA,REGION,NOM_PROVIN,T_POB,SUPERFICIE__KM2_');
   console.log(`Comunas en la capa del INE: ${comunas.length}`);
 
   const capitales = new Map<string, Registro>();
@@ -184,7 +184,12 @@ async function principal(): Promise<void> {
       throw new Error(`Comuna ${cod} ${nombre}: revisa CABECERAS / SIN_CABECERA (capital del INE: ${capital ? 'sí' : 'no'})`);
     }
     origenes[origen]++;
-    salida.push({ codigo: cod, nombre, region, ...ubicacion, cabecera, origen });
+    // Datos para las pistas del juego.
+    const provincia = nombrePropio(String(c.attributes['NOM_PROVIN'] ?? ''));
+    const poblacion = Number(c.attributes['T_POB']);
+    const superficie = Math.round(Number(c.attributes['SUPERFICIE__KM2_']));
+    if (!provincia || !(poblacion > 0) || !(superficie > 0)) throw new Error(`Faltan datos para las pistas: ${cod} ${nombre}`);
+    salida.push({ codigo: cod, nombre, region, ...ubicacion, cabecera, origen, provincia, poblacion, superficie });
   }
 
   salida.sort((a, b) => b.lat - a.lat);

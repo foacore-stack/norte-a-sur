@@ -19,7 +19,7 @@
 }
 
 .nas-contador {
-  margin: 0.25rem 0 0.5rem;
+  margin: 0;
   color: var(--texto-suave);
   text-align: center;
   font-variant-numeric: tabular-nums;
@@ -31,7 +31,7 @@
 }
 
 .polo {
-  margin: 0.35rem 0;
+  margin: 0.15rem 0;
   font-size: 0.95rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -40,7 +40,7 @@
 
 .columna {
   display: grid;
-  gap: 0.5rem;
+  gap: 0.35rem;
   width: 100%;
   max-width: 24rem;
   margin: 0 auto;
@@ -55,7 +55,7 @@
   justify-content: space-between;
   gap: 0.5rem;
   min-height: 3.25rem;
-  padding: 0.5rem 0.9rem;
+  padding: 0.25rem 0.9rem;
   border: 2px solid var(--borde);
   border-radius: 12px;
   background: var(--superficie);
@@ -93,6 +93,83 @@
   background: var(--ausente);
 }
 
+.tarjeta-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.tarjeta-nombre,
+.tarjeta-pista {
+  display: block;
+  line-height: 1.25;
+}
+
+.tarjeta-pista {
+  color: var(--texto-suave);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.tarjeta[data-estado] .tarjeta-pista {
+  color: inherit;
+}
+
+/* Marca pequeña: en la leyenda y en las tarjetas que se movieron después de probarlas. */
+.etiqueta {
+  flex: none;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--ausente);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.etiqueta[data-estado='correcto'] {
+  background: var(--correcto);
+}
+
+/* Amarillo de verdad, con texto oscuro para que se lea. En modo daltónico, el naranja del núcleo. */
+.tarjeta[data-estado='presente'],
+.etiqueta[data-estado='presente'] {
+  background: #f5c518;
+  color: #1a1a1a;
+}
+
+.tarjeta[data-estado='presente'] .tarjeta-icono {
+  color: inherit;
+}
+
+:root[data-daltonico] .tarjeta[data-estado='presente'],
+:root[data-daltonico] .etiqueta[data-estado='presente'] {
+  background: var(--presente);
+  color: #ffffff;
+}
+
+.nas-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.9rem;
+  margin: 0.35rem 0;
+  padding: 0;
+  font-size: 0.85rem;
+  list-style: none;
+}
+
+.nas-leyenda li {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.nas-proxima {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
 .tarjeta.fija {
   cursor: default;
   /* Las fijas no se arrastran: se puede desplazar la página tocándolas. */
@@ -110,7 +187,11 @@
 }
 
 .nas-comprobar {
-  margin-top: 0.75rem;
+  /* Siempre a la vista: con todas las pistas abiertas, la columna puede no caber en un celular chico. */
+  position: sticky;
+  bottom: calc(0.5rem + env(safe-area-inset-bottom));
+  z-index: 3;
+  margin-top: 0.4rem;
 }
 
 /* ---------- Final ---------- */
@@ -167,6 +248,11 @@
 .ejemplo p {
   margin: 0.4rem 0 0;
   text-align: center;
+}
+
+.ejemplo .ejemplo-titulo {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
 }
 
 @media (prefers-reduced-motion: reduce) {

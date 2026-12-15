@@ -1,6 +1,6 @@
 {
  "fuente": "INE, Censo 2017: capas Comunas, Ciudades, Pueblos, Aldeas y Caseríos (SIG Corporativo INE, services5.arcgis.com/hUyD8u3TeZLKPe4T)",
- "obtenido": "2026-12-14",
+ "obtenido": "2026-12-15",
  "excluidas": [
   "5201",
   "5104",
@@ -14,7 +14,10 @@
    "lat": -17.5924,
    "lon": -69.4865,
    "cabecera": "Visviri",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Parinacota",
+   "poblacion": 684,
+   "superficie": 2257
   },
   {
    "codigo": "15201",
@@ -23,7 +26,10 @@
    "lat": -18.1971,
    "lon": -69.5598,
    "cabecera": "Putre",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Parinacota",
+   "poblacion": 2765,
+   "superficie": 5885
   },
   {
    "codigo": "15101",
@@ -32,7 +38,10 @@
    "lat": -18.4764,
    "lon": -70.2927,
    "cabecera": "Arica",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arica",
+   "poblacion": 221364,
+   "superficie": 4792
   },
   {
    "codigo": "15102",
@@ -41,7 +50,10 @@
    "lat": -19.1549,
    "lon": -70.2069,
    "cabecera": "Cuya",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Arica",
+   "poblacion": 1255,
+   "superficie": 3935
   },
   {
    "codigo": "1403",
@@ -50,7 +62,10 @@
    "lat": -19.2604,
    "lon": -68.6409,
    "cabecera": "Colchane",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Tamarugal",
+   "poblacion": 1728,
+   "superficie": 4007
   },
   {
    "codigo": "1402",
@@ -59,7 +74,10 @@
    "lat": -19.3117,
    "lon": -69.4273,
    "cabecera": "Camiña",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Tamarugal",
+   "poblacion": 1250,
+   "superficie": 2200
   },
   {
    "codigo": "1404",
@@ -68,7 +86,10 @@
    "lat": -19.9955,
    "lon": -69.7707,
    "cabecera": "Huara",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tamarugal",
+   "poblacion": 2730,
+   "superficie": 10471
   },
   {
    "codigo": "1101",
@@ -77,7 +98,10 @@
    "lat": -20.2379,
    "lon": -70.1351,
    "cabecera": "Iquique",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Iquique",
+   "poblacion": 191468,
+   "superficie": 2288
   },
   {
    "codigo": "1401",
@@ -86,7 +110,10 @@
    "lat": -20.2576,
    "lon": -69.7816,
    "cabecera": "Pozo Almonte",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tamarugal",
+   "poblacion": 15711,
+   "superficie": 13769
   },
   {
    "codigo": "1107",
@@ -95,7 +122,10 @@
    "lat": -20.269,
    "lon": -70.0896,
    "cabecera": "Alto Hospicio",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Iquique",
+   "poblacion": 108375,
+   "superficie": 574
   },
   {
    "codigo": "1405",
@@ -104,7 +134,10 @@
    "lat": -20.4926,
    "lon": -69.3287,
    "cabecera": "Pica",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tamarugal",
+   "poblacion": 9296,
+   "superficie": 8983
   },
   {
    "codigo": "2202",
@@ -113,7 +146,10 @@
    "lat": -21.4575,
    "lon": -68.3154,
    "cabecera": "",
-   "origen": "centroide"
+   "origen": "centroide",
+   "provincia": "El Loa",
+   "poblacion": 321,
+   "superficie": 2921
   },
   {
    "codigo": "2301",
@@ -122,7 +158,10 @@
    "lat": -22.0861,
    "lon": -70.1967,
    "cabecera": "Tocopilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tocopilla",
+   "poblacion": 25186,
+   "superficie": 4031
   },
   {
    "codigo": "2302",
@@ -131,7 +170,10 @@
    "lat": -22.3405,
    "lon": -69.6636,
    "cabecera": "María Elena",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tocopilla",
+   "poblacion": 6457,
+   "superficie": 12432
   },
   {
    "codigo": "2201",
@@ -140,7 +182,10 @@
    "lat": -22.4598,
    "lon": -68.9215,
    "cabecera": "Calama",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "El Loa",
+   "poblacion": 165731,
+   "superficie": 15588
   },
   {
    "codigo": "2103",
@@ -149,7 +194,10 @@
    "lat": -22.8911,
    "lon": -69.3197,
    "cabecera": "Sierra Gorda",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Antofagasta",
+   "poblacion": 10186,
+   "superficie": 12880
   },
   {
    "codigo": "2203",
@@ -158,7 +206,10 @@
    "lat": -22.9083,
    "lon": -68.1974,
    "cabecera": "San Pedro de Atacama",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "El Loa",
+   "poblacion": 10996,
+   "superficie": 23539
   },
   {
    "codigo": "2102",
@@ -167,7 +218,10 @@
    "lat": -23.1035,
    "lon": -70.4512,
    "cabecera": "Mejillones",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Antofagasta",
+   "poblacion": 13467,
+   "superficie": 3569
   },
   {
    "codigo": "2101",
@@ -176,7 +230,10 @@
    "lat": -23.5955,
    "lon": -70.3965,
    "cabecera": "Antofagasta",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Antofagasta",
+   "poblacion": 361873,
+   "superficie": 30690
   },
   {
    "codigo": "2104",
@@ -185,7 +242,10 @@
    "lat": -25.4052,
    "lon": -70.4787,
    "cabecera": "Taltal",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Antofagasta",
+   "poblacion": 13317,
+   "superficie": 20403
   },
   {
    "codigo": "3201",
@@ -194,7 +254,10 @@
    "lat": -26.3446,
    "lon": -70.62,
    "cabecera": "Chañaral",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chañaral",
+   "poblacion": 12219,
+   "superficie": 5771
   },
   {
    "codigo": "3202",
@@ -203,7 +266,10 @@
    "lat": -26.3919,
    "lon": -70.0456,
    "cabecera": "Diego de Almagro",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chañaral",
+   "poblacion": 13925,
+   "superficie": 18977
   },
   {
    "codigo": "3102",
@@ -212,7 +278,10 @@
    "lat": -27.0671,
    "lon": -70.8178,
    "cabecera": "Caldera",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Copiapó",
+   "poblacion": 17662,
+   "superficie": 3681
   },
   {
    "codigo": "3101",
@@ -221,7 +290,10 @@
    "lat": -27.3834,
    "lon": -70.3093,
    "cabecera": "Copiapó",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Copiapó",
+   "poblacion": 153937,
+   "superficie": 17780
   },
   {
    "codigo": "3103",
@@ -230,7 +302,10 @@
    "lat": -27.4844,
    "lon": -70.2654,
    "cabecera": "Tierra Amarilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Copiapó",
+   "poblacion": 14019,
+   "superficie": 11251
   },
   {
    "codigo": "3304",
@@ -239,7 +314,10 @@
    "lat": -28.4683,
    "lon": -71.2173,
    "cabecera": "Huasco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Huasco",
+   "poblacion": 10149,
+   "superficie": 1602
   },
   {
    "codigo": "3303",
@@ -248,7 +326,10 @@
    "lat": -28.5099,
    "lon": -71.0811,
    "cabecera": "Freirina",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Huasco",
+   "poblacion": 7041,
+   "superficie": 3224
   },
   {
    "codigo": "3301",
@@ -257,7 +338,10 @@
    "lat": -28.5792,
    "lon": -70.7642,
    "cabecera": "Vallenar",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Huasco",
+   "poblacion": 51917,
+   "superficie": 7227
   },
   {
    "codigo": "3302",
@@ -266,7 +350,10 @@
    "lat": -28.7581,
    "lon": -70.4857,
    "cabecera": "Alto del Carmen",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Huasco",
+   "poblacion": 5299,
+   "superficie": 6156
   },
   {
    "codigo": "4104",
@@ -275,7 +362,10 @@
    "lat": -29.5114,
    "lon": -71.2016,
    "cabecera": "La Higuera",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Elqui",
+   "poblacion": 4241,
+   "superficie": 4161
   },
   {
    "codigo": "4101",
@@ -284,7 +374,10 @@
    "lat": -29.9165,
    "lon": -71.2424,
    "cabecera": "La Serena",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Elqui",
+   "poblacion": 221054,
+   "superficie": 1901
   },
   {
    "codigo": "4102",
@@ -293,7 +386,10 @@
    "lat": -29.9734,
    "lon": -71.312,
    "cabecera": "Coquimbo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Elqui",
+   "poblacion": 227730,
+   "superficie": 1425
   },
   {
    "codigo": "4105",
@@ -302,7 +398,10 @@
    "lat": -30.0276,
    "lon": -70.5183,
    "cabecera": "Paihuano",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Elqui",
+   "poblacion": 4497,
+   "superficie": 1514
   },
   {
    "codigo": "4106",
@@ -311,7 +410,10 @@
    "lat": -30.0297,
    "lon": -70.7066,
    "cabecera": "Vicuña",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Elqui",
+   "poblacion": 27771,
+   "superficie": 7579
   },
   {
    "codigo": "4103",
@@ -320,7 +422,10 @@
    "lat": -30.2386,
    "lon": -71.0824,
    "cabecera": "Andacollo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Elqui",
+   "poblacion": 11044,
+   "superficie": 515
   },
   {
    "codigo": "4305",
@@ -329,7 +434,10 @@
    "lat": -30.4305,
    "lon": -70.6537,
    "cabecera": "",
-   "origen": "centroide"
+   "origen": "centroide",
+   "provincia": "Limarí",
+   "poblacion": 4278,
+   "superficie": 2204
   },
   {
    "codigo": "4301",
@@ -338,7 +446,10 @@
    "lat": -30.5965,
    "lon": -71.1961,
    "cabecera": "Ovalle",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Limarí",
+   "poblacion": 111272,
+   "superficie": 3550
   },
   {
    "codigo": "4303",
@@ -347,7 +458,10 @@
    "lat": -30.6978,
    "lon": -70.963,
    "cabecera": "Monte Patria",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Limarí",
+   "poblacion": 30751,
+   "superficie": 4211
   },
   {
    "codigo": "4304",
@@ -356,7 +470,10 @@
    "lat": -30.8326,
    "lon": -71.2575,
    "cabecera": "Punitaqui",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Limarí",
+   "poblacion": 10956,
+   "superficie": 1093
   },
   {
    "codigo": "4302",
@@ -365,7 +482,10 @@
    "lat": -31.1785,
    "lon": -71.0036,
    "cabecera": "Combarbalá",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Limarí",
+   "poblacion": 13322,
+   "superficie": 2296
   },
   {
    "codigo": "4202",
@@ -374,7 +494,10 @@
    "lat": -31.402,
    "lon": -71.4574,
    "cabecera": "Canela Baja",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Choapa",
+   "poblacion": 9093,
+   "superficie": 2197
   },
   {
    "codigo": "4201",
@@ -383,7 +506,10 @@
    "lat": -31.6323,
    "lon": -71.1704,
    "cabecera": "Illapel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Choapa",
+   "poblacion": 30848,
+   "superficie": 2628
   },
   {
    "codigo": "4204",
@@ -392,7 +518,10 @@
    "lat": -31.7793,
    "lon": -70.9661,
    "cabecera": "Salamanca",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Choapa",
+   "poblacion": 29347,
+   "superficie": 3446
   },
   {
    "codigo": "4203",
@@ -401,7 +530,10 @@
    "lat": -31.9121,
    "lon": -71.503,
    "cabecera": "Los Vilos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Choapa",
+   "poblacion": 21382,
+   "superficie": 1859
   },
   {
    "codigo": "5404",
@@ -410,7 +542,10 @@
    "lat": -32.2529,
    "lon": -70.9361,
    "cabecera": "Petorca",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Petorca",
+   "poblacion": 9826,
+   "superficie": 1517
   },
   {
    "codigo": "5402",
@@ -419,7 +554,10 @@
    "lat": -32.4301,
    "lon": -71.0693,
    "cabecera": "Cabildo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Petorca",
+   "poblacion": 19388,
+   "superficie": 1456
   },
   {
    "codigo": "5401",
@@ -428,7 +566,10 @@
    "lat": -32.4521,
    "lon": -71.236,
    "cabecera": "La Ligua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Petorca",
+   "poblacion": 35390,
+   "superficie": 1165
   },
   {
    "codigo": "5403",
@@ -437,7 +578,10 @@
    "lat": -32.5057,
    "lon": -71.439,
    "cabecera": "Papudo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Petorca",
+   "poblacion": 6356,
+   "superficie": 167
   },
   {
    "codigo": "5405",
@@ -446,7 +590,10 @@
    "lat": -32.5553,
    "lon": -71.4567,
    "cabecera": "Zapallar",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Petorca",
+   "poblacion": 7339,
+   "superficie": 289
   },
   {
    "codigo": "5705",
@@ -455,7 +602,10 @@
    "lat": -32.6218,
    "lon": -70.7132,
    "cabecera": "Putaendo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 16754,
+   "superficie": 1450
   },
   {
    "codigo": "5105",
@@ -464,7 +614,10 @@
    "lat": -32.7125,
    "lon": -71.4086,
    "cabecera": "Puchuncaví",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 18546,
+   "superficie": 301
   },
   {
    "codigo": "5506",
@@ -473,7 +626,10 @@
    "lat": -32.7353,
    "lon": -71.2069,
    "cabecera": "Nogales",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Quillota",
+   "poblacion": 22120,
+   "superficie": 405
   },
   {
    "codigo": "5701",
@@ -482,7 +638,10 @@
    "lat": -32.7494,
    "lon": -70.714,
    "cabecera": "San Felipe",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 76844,
+   "superficie": 187
   },
   {
    "codigo": "5706",
@@ -491,7 +650,10 @@
    "lat": -32.7497,
    "lon": -70.6496,
    "cabecera": "Santa María",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 15241,
+   "superficie": 166
   },
   {
    "codigo": "5704",
@@ -500,7 +662,10 @@
    "lat": -32.7817,
    "lon": -70.8452,
    "cabecera": "Panquehue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 7273,
+   "superficie": 121
   },
   {
    "codigo": "5502",
@@ -509,7 +674,10 @@
    "lat": -32.7853,
    "lon": -71.2014,
    "cabecera": "La Calera",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Quillota",
+   "poblacion": 50554,
+   "superficie": 59
   },
   {
    "codigo": "5702",
@@ -518,7 +686,10 @@
    "lat": -32.7864,
    "lon": -70.963,
    "cabecera": "Catemu",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 13998,
+   "superficie": 361
   },
   {
    "codigo": "5107",
@@ -527,7 +698,10 @@
    "lat": -32.7898,
    "lon": -71.5212,
    "cabecera": "Quintero",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 31923,
+   "superficie": 146
   },
   {
    "codigo": "5304",
@@ -536,7 +710,10 @@
    "lat": -32.803,
    "lon": -70.581,
    "cabecera": "San Esteban",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Los Andes",
+   "poblacion": 18855,
+   "superficie": 1374
   },
   {
    "codigo": "5503",
@@ -545,7 +722,10 @@
    "lat": -32.8086,
    "lon": -71.1437,
    "cabecera": "Hijuelas",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Quillota",
+   "poblacion": 17988,
+   "superficie": 269
   },
   {
    "codigo": "5504",
@@ -554,7 +734,10 @@
    "lat": -32.8317,
    "lon": -71.2316,
    "cabecera": "La Cruz",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Quillota",
+   "poblacion": 22098,
+   "superficie": 78
   },
   {
    "codigo": "5301",
@@ -563,7 +746,10 @@
    "lat": -32.8363,
    "lon": -70.5998,
    "cabecera": "Los Andes",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Los Andes",
+   "poblacion": 66708,
+   "superficie": 1233
   },
   {
    "codigo": "5703",
@@ -572,7 +758,10 @@
    "lat": -32.8414,
    "lon": -70.9576,
    "cabecera": "Llaillay",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Felipe de Aconcagua",
+   "poblacion": 24608,
+   "superficie": 349
   },
   {
    "codigo": "5303",
@@ -581,7 +770,10 @@
    "lat": -32.8462,
    "lon": -70.6883,
    "cabecera": "Rinconada",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Los Andes",
+   "poblacion": 10207,
+   "superficie": 123
   },
   {
    "codigo": "5302",
@@ -590,7 +782,10 @@
    "lat": -32.8618,
    "lon": -70.6292,
    "cabecera": "Calle Larga",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Los Andes",
+   "poblacion": 14832,
+   "superficie": 322
   },
   {
    "codigo": "5501",
@@ -599,7 +794,10 @@
    "lat": -32.8821,
    "lon": -71.2497,
    "cabecera": "Quillota",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Quillota",
+   "poblacion": 90517,
+   "superficie": 302
   },
   {
    "codigo": "5103",
@@ -608,7 +806,10 @@
    "lat": -32.9332,
    "lon": -71.5093,
    "cabecera": "Concón",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 42152,
+   "superficie": 77
   },
   {
    "codigo": "5803",
@@ -617,7 +818,10 @@
    "lat": -32.9941,
    "lon": -71.1741,
    "cabecera": "Olmué",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Marga Marga",
+   "poblacion": 17516,
+   "superficie": 231
   },
   {
    "codigo": "5802",
@@ -626,7 +830,10 @@
    "lat": -32.9976,
    "lon": -71.2604,
    "cabecera": "Limache",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Marga Marga",
+   "poblacion": 46121,
+   "superficie": 295
   },
   {
    "codigo": "5109",
@@ -635,7 +842,10 @@
    "lat": -33.0275,
    "lon": -71.5154,
    "cabecera": "Viña del Mar",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 334248,
+   "superficie": 121
   },
   {
    "codigo": "5804",
@@ -644,7 +854,10 @@
    "lat": -33.0463,
    "lon": -71.3706,
    "cabecera": "Villa Alemana",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Marga Marga",
+   "poblacion": 126548,
+   "superficie": 96
   },
   {
    "codigo": "5801",
@@ -653,7 +866,10 @@
    "lat": -33.0542,
    "lon": -71.4321,
    "cabecera": "Quilpué",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Marga Marga",
+   "poblacion": 151708,
+   "superficie": 536
   },
   {
    "codigo": "5101",
@@ -662,7 +878,10 @@
    "lat": -33.0584,
    "lon": -71.6108,
    "cabecera": "Valparaíso",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 296655,
+   "superficie": 318
   },
   {
    "codigo": "13303",
@@ -671,7 +890,10 @@
    "lat": -33.0844,
    "lon": -70.9251,
    "cabecera": "Tiltil",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chacabuco",
+   "poblacion": 19312,
+   "superficie": 654
   },
   {
    "codigo": "13301",
@@ -680,7 +902,10 @@
    "lat": -33.2002,
    "lon": -70.6669,
    "cabecera": "Colina",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chacabuco",
+   "poblacion": 146207,
+   "superficie": 971
   },
   {
    "codigo": "13302",
@@ -689,7 +914,10 @@
    "lat": -33.2871,
    "lon": -70.8773,
    "cabecera": "Lampa",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chacabuco",
+   "poblacion": 102034,
+   "superficie": 450
   },
   {
    "codigo": "5102",
@@ -698,7 +926,10 @@
    "lat": -33.3163,
    "lon": -71.4045,
    "cabecera": "Casablanca",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valparaíso",
+   "poblacion": 26867,
+   "superficie": 955
   },
   {
    "codigo": "13115",
@@ -707,7 +938,10 @@
    "lat": -33.3434,
    "lon": -70.5175,
    "cabecera": "Lo Barnechea",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 105833,
+   "superficie": 1023
   },
   {
    "codigo": "13125",
@@ -716,7 +950,10 @@
    "lat": -33.3589,
    "lon": -70.7235,
    "cabecera": "Qulicura",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 210410,
+   "superficie": 57
   },
   {
    "codigo": "13107",
@@ -725,7 +962,10 @@
    "lat": -33.3695,
    "lon": -70.6465,
    "cabecera": "Huechuraba",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 98671,
+   "superficie": 45
   },
   {
    "codigo": "5602",
@@ -734,7 +974,10 @@
    "lat": -33.3703,
    "lon": -71.6651,
    "cabecera": "Algarrobo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 13817,
+   "superficie": 176
   },
   {
    "codigo": "13132",
@@ -743,7 +986,10 @@
    "lat": -33.3791,
    "lon": -70.5726,
    "cabecera": "Vitacura",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 85384,
+   "superficie": 28
   },
   {
    "codigo": "13104",
@@ -752,7 +998,10 @@
    "lat": -33.3834,
    "lon": -70.6766,
    "cabecera": "Conchalí",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 126955,
+   "superficie": 11
   },
   {
    "codigo": "13128",
@@ -761,7 +1010,10 @@
    "lat": -33.4018,
    "lon": -70.7278,
    "cabecera": "Renca",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 147151,
+   "superficie": 24
   },
   {
    "codigo": "13503",
@@ -770,7 +1022,10 @@
    "lat": -33.4037,
    "lon": -71.1365,
    "cabecera": "Curacaví",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Melipilla",
+   "poblacion": 32579,
+   "superficie": 694
   },
   {
    "codigo": "13114",
@@ -779,7 +1034,10 @@
    "lat": -33.4048,
    "lon": -70.5387,
    "cabecera": "Las Condes",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 294838,
+   "superficie": 99
   },
   {
    "codigo": "13127",
@@ -788,7 +1046,10 @@
    "lat": -33.4053,
    "lon": -70.6393,
    "cabecera": "Recoleta",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 157851,
+   "superficie": 16
   },
   {
    "codigo": "5604",
@@ -797,7 +1058,10 @@
    "lat": -33.4089,
    "lon": -71.6872,
    "cabecera": "El Quisco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 15955,
+   "superficie": 51
   },
   {
    "codigo": "13108",
@@ -806,7 +1070,10 @@
    "lat": -33.4144,
    "lon": -70.6651,
    "cabecera": "Independencia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 100281,
+   "superficie": 7
   },
   {
    "codigo": "13103",
@@ -815,7 +1082,10 @@
    "lat": -33.4222,
    "lon": -70.7441,
    "cabecera": "Cerro Navia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 132622,
+   "superficie": 11
   },
   {
    "codigo": "13126",
@@ -824,7 +1094,10 @@
    "lat": -33.4276,
    "lon": -70.7011,
    "cabecera": "Quinta Normal",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 110026,
+   "superficie": 12
   },
   {
    "codigo": "13123",
@@ -833,7 +1106,10 @@
    "lat": -33.4316,
    "lon": -70.612,
    "cabecera": "Providencia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 142079,
+   "superficie": 14
   },
   {
    "codigo": "13124",
@@ -842,7 +1118,10 @@
    "lat": -33.4451,
    "lon": -70.758,
    "cabecera": "Pudahuel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 230293,
+   "superficie": 197
   },
   {
    "codigo": "13113",
@@ -851,7 +1130,10 @@
    "lat": -33.4462,
    "lon": -70.5419,
    "cabecera": "La Reina",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 92787,
+   "superficie": 23
   },
   {
    "codigo": "13117",
@@ -860,7 +1142,10 @@
    "lat": -33.4468,
    "lon": -70.723,
    "cabecera": "Lo Prado",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 96249,
+   "superficie": 7
   },
   {
    "codigo": "13101",
@@ -869,7 +1154,10 @@
    "lat": -33.4533,
    "lon": -70.6566,
    "cabecera": "Santiago",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 404495,
+   "superficie": 23
   },
   {
    "codigo": "5605",
@@ -878,7 +1166,10 @@
    "lat": -33.4563,
    "lon": -71.6492,
    "cabecera": "El Tabo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 13286,
+   "superficie": 99
   },
   {
    "codigo": "13120",
@@ -887,7 +1178,10 @@
    "lat": -33.4578,
    "lon": -70.5988,
    "cabecera": "Ñuñoa",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 208237,
+   "superficie": 17
   },
   {
    "codigo": "13106",
@@ -896,7 +1190,10 @@
    "lat": -33.4641,
    "lon": -70.7007,
    "cabecera": "Estación Central",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 147041,
+   "superficie": 14
   },
   {
    "codigo": "13122",
@@ -905,7 +1202,10 @@
    "lat": -33.4867,
    "lon": -70.5467,
    "cabecera": "Peñalolén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 241599,
+   "superficie": 54
   },
   {
    "codigo": "13118",
@@ -914,7 +1214,10 @@
    "lat": -33.4893,
    "lon": -70.5999,
    "cabecera": "Macul",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 116534,
+   "superficie": 13
   },
   {
    "codigo": "13121",
@@ -923,7 +1226,10 @@
    "lat": -33.4915,
    "lon": -70.6755,
    "cabecera": "Pedro Aguirre Cerda",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 101174,
+   "superficie": 9
   },
   {
    "codigo": "13129",
@@ -932,7 +1238,10 @@
    "lat": -33.496,
    "lon": -70.6284,
    "cabecera": "San Joaquín",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 94492,
+   "superficie": 10
   },
   {
    "codigo": "13130",
@@ -941,7 +1250,10 @@
    "lat": -33.499,
    "lon": -70.6515,
    "cabecera": "San Miguel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 107954,
+   "superficie": 10
   },
   {
    "codigo": "13102",
@@ -950,7 +1262,10 @@
    "lat": -33.4995,
    "lon": -70.7123,
    "cabecera": "Cerrillos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 80832,
+   "superficie": 17
   },
   {
    "codigo": "13504",
@@ -959,7 +1274,10 @@
    "lat": -33.5152,
    "lon": -71.1208,
    "cabecera": "María Pinto",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Melipilla",
+   "poblacion": 13590,
+   "superficie": 395
   },
   {
    "codigo": "13119",
@@ -968,7 +1286,10 @@
    "lat": -33.5186,
    "lon": -70.764,
    "cabecera": "Maipú",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 521627,
+   "superficie": 138
   },
   {
    "codigo": "13116",
@@ -977,7 +1298,10 @@
    "lat": -33.5204,
    "lon": -70.6897,
    "cabecera": "Lo Espejo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 98804,
+   "superficie": 8
   },
   {
    "codigo": "13109",
@@ -986,7 +1310,10 @@
    "lat": -33.5301,
    "lon": -70.6638,
    "cabecera": "La Cisterna",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 90119,
+   "superficie": 10
   },
   {
    "codigo": "13110",
@@ -995,7 +1322,10 @@
    "lat": -33.5347,
    "lon": -70.5728,
    "cabecera": "La Florida",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 366916,
+   "superficie": 71
   },
   {
    "codigo": "13111",
@@ -1004,7 +1334,10 @@
    "lat": -33.5356,
    "lon": -70.6225,
    "cabecera": "La Granja",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 116571,
+   "superficie": 10
   },
   {
    "codigo": "13131",
@@ -1013,7 +1346,10 @@
    "lat": -33.5405,
    "lon": -70.6424,
    "cabecera": "San Ramón",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 82900,
+   "superficie": 6
   },
   {
    "codigo": "5603",
@@ -1022,7 +1358,10 @@
    "lat": -33.5431,
    "lon": -71.5941,
    "cabecera": "Cartagena",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 22738,
+   "superficie": 245
   },
   {
    "codigo": "13105",
@@ -1031,7 +1370,10 @@
    "lat": -33.5628,
    "lon": -70.6762,
    "cabecera": "El Bosque",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 162505,
+   "superficie": 14
   },
   {
    "codigo": "13604",
@@ -1040,7 +1382,10 @@
    "lat": -33.5694,
    "lon": -70.8131,
    "cabecera": "Padre Hurtado",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talagante",
+   "poblacion": 63250,
+   "superficie": 81
   },
   {
    "codigo": "13112",
@@ -1049,7 +1394,10 @@
    "lat": -33.5876,
    "lon": -70.6371,
    "cabecera": "La Pintana",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Santiago",
+   "poblacion": 177335,
+   "superficie": 30
   },
   {
    "codigo": "13401",
@@ -1058,7 +1406,10 @@
    "lat": -33.5931,
    "lon": -70.7001,
    "cabecera": "San Bernardo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Maipo",
+   "poblacion": 301313,
+   "superficie": 153
   },
   {
    "codigo": "5601",
@@ -1067,7 +1418,10 @@
    "lat": -33.5952,
    "lon": -71.6068,
    "cabecera": "San Antonio",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 91350,
+   "superficie": 399
   },
   {
    "codigo": "13201",
@@ -1076,7 +1430,10 @@
    "lat": -33.5963,
    "lon": -70.5658,
    "cabecera": "Puente Alto",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cordillera",
+   "poblacion": 568106,
+   "superficie": 88
   },
   {
    "codigo": "13605",
@@ -1085,7 +1442,10 @@
    "lat": -33.6069,
    "lon": -70.8755,
    "cabecera": "Peñaflor",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talagante",
+   "poblacion": 90201,
+   "superficie": 69
   },
   {
    "codigo": "13403",
@@ -1094,7 +1454,10 @@
    "lat": -33.6231,
    "lon": -70.7899,
    "cabecera": "",
-   "origen": "centroide"
+   "origen": "centroide",
+   "provincia": "Maipo",
+   "poblacion": 25392,
+   "superficie": 73
   },
   {
    "codigo": "13202",
@@ -1103,7 +1466,10 @@
    "lat": -33.6267,
    "lon": -70.5483,
    "cabecera": "Pirque",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cordillera",
+   "poblacion": 26521,
+   "superficie": 445
   },
   {
    "codigo": "13203",
@@ -1112,7 +1478,10 @@
    "lat": -33.6401,
    "lon": -70.3514,
    "cabecera": "San José de Maipo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cordillera",
+   "poblacion": 18189,
+   "superficie": 4983
   },
   {
    "codigo": "5606",
@@ -1121,7 +1490,10 @@
    "lat": -33.6456,
    "lon": -71.6251,
    "cabecera": "Santo Domingo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "San Antonio",
+   "poblacion": 10900,
+   "superficie": 532
   },
   {
    "codigo": "13601",
@@ -1130,7 +1502,10 @@
    "lat": -33.6663,
    "lon": -70.9325,
    "cabecera": "Talagante",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talagante",
+   "poblacion": 74237,
+   "superficie": 127
   },
   {
    "codigo": "13501",
@@ -1139,7 +1514,10 @@
    "lat": -33.686,
    "lon": -71.2145,
    "cabecera": "Melipilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Melipilla",
+   "poblacion": 123627,
+   "superficie": 1352
   },
   {
    "codigo": "13602",
@@ -1148,7 +1526,10 @@
    "lat": -33.6905,
    "lon": -71.0132,
    "cabecera": "El Monte",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talagante",
+   "poblacion": 35923,
+   "superficie": 115
   },
   {
    "codigo": "13402",
@@ -1157,7 +1538,10 @@
    "lat": -33.7368,
    "lon": -70.7482,
    "cabecera": "Buin",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Maipo",
+   "poblacion": 96614,
+   "superficie": 217
   },
   {
    "codigo": "13603",
@@ -1166,7 +1550,10 @@
    "lat": -33.753,
    "lon": -70.9058,
    "cabecera": "Isla de Maipo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talagante",
+   "poblacion": 36219,
+   "superficie": 189
   },
   {
    "codigo": "13404",
@@ -1175,7 +1562,10 @@
    "lat": -33.8113,
    "lon": -70.7338,
    "cabecera": "Paine",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Maipo",
+   "poblacion": 72759,
+   "superficie": 678
   },
   {
    "codigo": "13505",
@@ -1184,7 +1574,10 @@
    "lat": -33.8932,
    "lon": -71.4552,
    "cabecera": "San Pedro",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Melipilla",
+   "poblacion": 9726,
+   "superficie": 788
   },
   {
    "codigo": "6205",
@@ -1193,7 +1586,10 @@
    "lat": -33.9509,
    "lon": -71.8333,
    "cabecera": "Navidad",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Cardenal Caro",
+   "poblacion": 6641,
+   "superficie": 299
   },
   {
    "codigo": "6110",
@@ -1202,7 +1598,10 @@
    "lat": -33.9792,
    "lon": -70.7078,
    "cabecera": "San Francisco de Mostazal",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Cachapoal",
+   "poblacion": 25343,
+   "superficie": 525
   },
   {
    "codigo": "13502",
@@ -1211,7 +1610,10 @@
    "lat": -34.0331,
    "lon": -71.1029,
    "cabecera": "Villa Alhué",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Melipilla",
+   "poblacion": 6444,
+   "superficie": 845
   },
   {
    "codigo": "6102",
@@ -1220,7 +1622,10 @@
    "lat": -34.0388,
    "lon": -70.6584,
    "cabecera": "Codegua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 12988,
+   "superficie": 285
   },
   {
    "codigo": "6106",
@@ -1229,7 +1634,10 @@
    "lat": -34.0696,
    "lon": -70.7289,
    "cabecera": "Graneros",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 33437,
+   "superficie": 112
   },
   {
    "codigo": "6203",
@@ -1238,7 +1646,10 @@
    "lat": -34.1191,
    "lon": -71.7262,
    "cabecera": "Litueche",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cardenal Caro",
+   "poblacion": 6294,
+   "superficie": 619
   },
   {
    "codigo": "6101",
@@ -1247,7 +1658,10 @@
    "lat": -34.1681,
    "lon": -70.7381,
    "cabecera": "Rancagua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 241774,
+   "superficie": 262
   },
   {
    "codigo": "6108",
@@ -1256,7 +1670,10 @@
    "lat": -34.183,
    "lon": -70.6652,
    "cabecera": "Machalí",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 52505,
+   "superficie": 2593
   },
   {
    "codigo": "6202",
@@ -1265,7 +1682,10 @@
    "lat": -34.2049,
    "lon": -71.6528,
    "cabecera": "La Estrella",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Cardenal Caro",
+   "poblacion": 3041,
+   "superficie": 433
   },
   {
    "codigo": "6111",
@@ -1274,7 +1694,10 @@
    "lat": -34.2105,
    "lon": -70.8166,
    "cabecera": "Olivar Alto",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 13608,
+   "superficie": 47
   },
   {
    "codigo": "6105",
@@ -1283,7 +1706,10 @@
    "lat": -34.2321,
    "lon": -70.9725,
    "cabecera": "Doñihue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 20887,
+   "superficie": 80
   },
   {
    "codigo": "6103",
@@ -1292,7 +1718,10 @@
    "lat": -34.2743,
    "lon": -70.9656,
    "cabecera": "Coinco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 7359,
+   "superficie": 98
   },
   {
    "codigo": "6104",
@@ -1301,7 +1730,10 @@
    "lat": -34.2784,
    "lon": -71.0681,
    "cabecera": "Coltauco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 19597,
+   "superficie": 223
   },
   {
    "codigo": "6116",
@@ -1310,7 +1742,10 @@
    "lat": -34.2837,
    "lon": -70.8224,
    "cabecera": "Requínoa",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 27968,
+   "superficie": 674
   },
   {
    "codigo": "6107",
@@ -1319,7 +1754,10 @@
    "lat": -34.2891,
    "lon": -71.3068,
    "cabecera": "Las Cabras",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 24640,
+   "superficie": 751
   },
   {
    "codigo": "6114",
@@ -1328,7 +1766,10 @@
    "lat": -34.3561,
    "lon": -70.9685,
    "cabecera": "Quinta de Tilcoco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 13002,
+   "superficie": 87
   },
   {
    "codigo": "6113",
@@ -1337,7 +1778,10 @@
    "lat": -34.3621,
    "lon": -71.2753,
    "cabecera": "Pichidegua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 19714,
+   "superficie": 319
   },
   {
    "codigo": "6112",
@@ -1346,7 +1790,10 @@
    "lat": -34.3938,
    "lon": -71.1713,
    "cabecera": "Peumo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 14313,
+   "superficie": 155
   },
   {
    "codigo": "6201",
@@ -1355,7 +1802,10 @@
    "lat": -34.3967,
    "lon": -72.0089,
    "cabecera": "Pichilemu",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cardenal Caro",
+   "poblacion": 16394,
+   "superficie": 716
   },
   {
    "codigo": "6204",
@@ -1364,7 +1814,10 @@
    "lat": -34.3977,
    "lon": -71.6201,
    "cabecera": "Marchihue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cardenal Caro",
+   "poblacion": 7308,
+   "superficie": 658
   },
   {
    "codigo": "6115",
@@ -1373,7 +1826,10 @@
    "lat": -34.4036,
    "lon": -70.856,
    "cabecera": "Rengo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 58825,
+   "superficie": 585
   },
   {
    "codigo": "6117",
@@ -1382,7 +1838,10 @@
    "lat": -34.4372,
    "lon": -71.0727,
    "cabecera": "San Vicente de Tagua Tagua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 46766,
+   "superficie": 484
   },
   {
    "codigo": "6109",
@@ -1391,7 +1850,10 @@
    "lat": -34.4478,
    "lon": -70.9483,
    "cabecera": "Malloa",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cachapoal",
+   "poblacion": 13407,
+   "superficie": 220
   },
   {
    "codigo": "6307",
@@ -1400,7 +1862,10 @@
    "lat": -34.4795,
    "lon": -71.4734,
    "cabecera": "Peralillo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 11007,
+   "superficie": 282
   },
   {
    "codigo": "6301",
@@ -1409,7 +1874,10 @@
    "lat": -34.5858,
    "lon": -70.9894,
    "cabecera": "San Fernando",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 73973,
+   "superficie": 2321
   },
   {
    "codigo": "6306",
@@ -1418,7 +1886,10 @@
    "lat": -34.5917,
    "lon": -71.3608,
    "cabecera": "Palmilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 12482,
+   "superficie": 235
   },
   {
    "codigo": "6309",
@@ -1427,7 +1898,10 @@
    "lat": -34.6014,
    "lon": -71.6531,
    "cabecera": "Pumanque",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Colchagua",
+   "poblacion": 3421,
+   "superficie": 441
   },
   {
    "codigo": "6310",
@@ -1436,7 +1910,10 @@
    "lat": -34.6347,
    "lon": -71.3605,
    "cabecera": "Santa Cruz",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 37855,
+   "superficie": 394
   },
   {
    "codigo": "6308",
@@ -1445,7 +1922,10 @@
    "lat": -34.6363,
    "lon": -71.1148,
    "cabecera": "Placilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 8738,
+   "superficie": 144
   },
   {
    "codigo": "6206",
@@ -1454,7 +1934,10 @@
    "lat": -34.6481,
    "lon": -71.9016,
    "cabecera": "Paredones",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cardenal Caro",
+   "poblacion": 6188,
+   "superficie": 574
   },
   {
    "codigo": "6305",
@@ -1463,7 +1946,10 @@
    "lat": -34.6513,
    "lon": -71.1984,
    "cabecera": "Nancagua",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 17833,
+   "superficie": 152
   },
   {
    "codigo": "6303",
@@ -1472,7 +1958,10 @@
    "lat": -34.7022,
    "lon": -71.0358,
    "cabecera": "Chimbarongo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 35399,
+   "superficie": 509
   },
   {
    "codigo": "6302",
@@ -1481,7 +1970,10 @@
    "lat": -34.7238,
    "lon": -71.2808,
    "cabecera": "Chépica",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 15037,
+   "superficie": 478
   },
   {
    "codigo": "6304",
@@ -1490,7 +1982,10 @@
    "lat": -34.7304,
    "lon": -71.6525,
    "cabecera": "Lolol",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Colchagua",
+   "poblacion": 6811,
+   "superficie": 597
   },
   {
    "codigo": "7308",
@@ -1499,7 +1994,10 @@
    "lat": -34.8748,
    "lon": -71.1607,
    "cabecera": "Teno",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 28921,
+   "superficie": 619
   },
   {
    "codigo": "7309",
@@ -1508,7 +2006,10 @@
    "lat": -34.8845,
    "lon": -71.9931,
    "cabecera": "Vichuquén",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Curicó",
+   "poblacion": 4322,
+   "superficie": 452
   },
   {
    "codigo": "7305",
@@ -1517,7 +2018,10 @@
    "lat": -34.922,
    "lon": -71.3111,
    "cabecera": "Rauco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 10484,
+   "superficie": 309
   },
   {
    "codigo": "7306",
@@ -1526,7 +2030,10 @@
    "lat": -34.9569,
    "lon": -71.1244,
    "cabecera": "Romeral",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Curicó",
+   "poblacion": 15187,
+   "superficie": 1603
   },
   {
    "codigo": "7301",
@@ -1535,7 +2042,10 @@
    "lat": -34.9764,
    "lon": -71.2293,
    "cabecera": "Curicó",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 149136,
+   "superficie": 1334
   },
   {
    "codigo": "7302",
@@ -1544,7 +2054,10 @@
    "lat": -34.9815,
    "lon": -71.7902,
    "cabecera": "Hualañé",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 9657,
+   "superficie": 632
   },
   {
    "codigo": "7303",
@@ -1553,7 +2066,10 @@
    "lat": -34.9872,
    "lon": -71.9801,
    "cabecera": "Licantén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 6653,
+   "superficie": 272
   },
   {
    "codigo": "7307",
@@ -1562,7 +2078,10 @@
    "lat": -34.9994,
    "lon": -71.3821,
    "cabecera": "Sagrada Familia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 18544,
+   "superficie": 548
   },
   {
    "codigo": "7304",
@@ -1571,7 +2090,10 @@
    "lat": -35.0878,
    "lon": -71.2737,
    "cabecera": "Molina",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Curicó",
+   "poblacion": 45976,
+   "superficie": 1518
   },
   {
    "codigo": "7103",
@@ -1580,7 +2102,10 @@
    "lat": -35.0945,
    "lon": -72.0222,
    "cabecera": "Curepto",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Talca",
+   "poblacion": 9448,
+   "superficie": 1069
   },
   {
    "codigo": "7108",
@@ -1589,7 +2114,10 @@
    "lat": -35.2836,
    "lon": -71.2618,
    "cabecera": "Cumpeo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 13906,
+   "superficie": 434
   },
   {
    "codigo": "7110",
@@ -1598,7 +2126,10 @@
    "lat": -35.3085,
    "lon": -71.524,
    "cabecera": "San Rafael",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 9191,
+   "superficie": 262
   },
   {
    "codigo": "7102",
@@ -1607,7 +2138,10 @@
    "lat": -35.3346,
    "lon": -72.4168,
    "cabecera": "Constitución",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 46068,
+   "superficie": 1334
   },
   {
    "codigo": "7106",
@@ -1616,7 +2150,10 @@
    "lat": -35.3837,
    "lon": -71.4442,
    "cabecera": "Pelarco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 8422,
+   "superficie": 331
   },
   {
    "codigo": "7107",
@@ -1625,7 +2162,10 @@
    "lat": -35.3925,
    "lon": -71.8029,
    "cabecera": "Pencahue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 8245,
+   "superficie": 956
   },
   {
    "codigo": "7101",
@@ -1634,7 +2174,10 @@
    "lat": -35.4245,
    "lon": -71.6466,
    "cabecera": "Talca",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 220357,
+   "superficie": 232
   },
   {
    "codigo": "7105",
@@ -1643,7 +2186,10 @@
    "lat": -35.521,
    "lon": -71.6897,
    "cabecera": "Maule",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 49721,
+   "superficie": 243
   },
   {
    "codigo": "7109",
@@ -1652,7 +2198,10 @@
    "lat": -35.5356,
    "lon": -71.4915,
    "cabecera": "San Clemente",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 43269,
+   "superficie": 4501
   },
   {
    "codigo": "7104",
@@ -1661,7 +2210,10 @@
    "lat": -35.5919,
    "lon": -72.2776,
    "cabecera": "Empedrado",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Talca",
+   "poblacion": 4142,
+   "superficie": 568
   },
   {
    "codigo": "7406",
@@ -1670,7 +2222,10 @@
    "lat": -35.5971,
    "lon": -71.7212,
    "cabecera": "San Javier",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Linares",
+   "poblacion": 45547,
+   "superficie": 1311
   },
   {
    "codigo": "7407",
@@ -1679,7 +2234,10 @@
    "lat": -35.6823,
    "lon": -71.7371,
    "cabecera": "Villa Alegre",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Linares",
+   "poblacion": 16221,
+   "superficie": 190
   },
   {
    "codigo": "7402",
@@ -1688,7 +2246,10 @@
    "lat": -35.6969,
    "lon": -71.403,
    "cabecera": "Colbún",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Linares",
+   "poblacion": 20765,
+   "superficie": 2926
   },
   {
    "codigo": "7202",
@@ -1697,7 +2258,10 @@
    "lat": -35.7382,
    "lon": -72.5337,
    "cabecera": "Chanco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cauquenes",
+   "poblacion": 8928,
+   "superficie": 529
   },
   {
    "codigo": "7408",
@@ -1706,7 +2270,10 @@
    "lat": -35.7461,
    "lon": -71.5825,
    "cabecera": "Yerbas Buenas",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Linares",
+   "poblacion": 18081,
+   "superficie": 260
   },
   {
    "codigo": "7203",
@@ -1715,7 +2282,10 @@
    "lat": -35.8458,
    "lon": -72.6358,
    "cabecera": "Curanipe",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Cauquenes",
+   "poblacion": 7571,
+   "superficie": 370
   },
   {
    "codigo": "7401",
@@ -1724,7 +2294,10 @@
    "lat": -35.8459,
    "lon": -71.5947,
    "cabecera": "Linares",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Linares",
+   "poblacion": 93602,
+   "superficie": 1467
   },
   {
    "codigo": "7403",
@@ -1733,7 +2306,10 @@
    "lat": -35.9658,
    "lon": -71.6887,
    "cabecera": "Longaví",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Linares",
+   "poblacion": 30534,
+   "superficie": 1455
   },
   {
    "codigo": "7201",
@@ -1742,7 +2318,10 @@
    "lat": -35.9663,
    "lon": -72.3281,
    "cabecera": "Cauquenes",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cauquenes",
+   "poblacion": 40441,
+   "superficie": 2127
   },
   {
    "codigo": "7405",
@@ -1751,7 +2330,10 @@
    "lat": -36.054,
    "lon": -71.7612,
    "cabecera": "Retiro",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Linares",
+   "poblacion": 19974,
+   "superficie": 826
   },
   {
    "codigo": "16202",
@@ -1760,7 +2342,10 @@
    "lat": -36.1326,
    "lon": -72.7933,
    "cabecera": "Cobquecura",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 5012,
+   "superficie": 576
   },
   {
    "codigo": "7404",
@@ -1769,7 +2354,10 @@
    "lat": -36.14,
    "lon": -71.8264,
    "cabecera": "Parral",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Linares",
+   "poblacion": 41637,
+   "superficie": 1638
   },
   {
    "codigo": "16303",
@@ -1778,7 +2366,10 @@
    "lat": -36.2809,
    "lon": -71.8147,
    "cabecera": "San Gregorio",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Punilla",
+   "poblacion": 11152,
+   "superficie": 494
   },
   {
    "codigo": "16201",
@@ -1787,7 +2378,10 @@
    "lat": -36.2814,
    "lon": -72.5429,
    "cabecera": "Quirihue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 11594,
+   "superficie": 584
   },
   {
    "codigo": "16204",
@@ -1796,7 +2390,10 @@
    "lat": -36.3969,
    "lon": -72.4012,
    "cabecera": "Ninhue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 5213,
+   "superficie": 403
   },
   {
    "codigo": "16301",
@@ -1805,7 +2402,10 @@
    "lat": -36.4271,
    "lon": -71.9574,
    "cabecera": "San Carlos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Punilla",
+   "poblacion": 53024,
+   "superficie": 877
   },
   {
    "codigo": "16207",
@@ -1814,7 +2414,10 @@
    "lat": -36.4319,
    "lon": -72.6713,
    "cabecera": "Treguaco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 5401,
+   "superficie": 313
   },
   {
    "codigo": "16203",
@@ -1823,7 +2426,10 @@
    "lat": -36.4919,
    "lon": -72.7051,
    "cabecera": "Coelemu",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 15995,
+   "superficie": 344
   },
   {
    "codigo": "16305",
@@ -1832,7 +2438,10 @@
    "lat": -36.5029,
    "lon": -72.2157,
    "cabecera": "San Nicolás",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Punilla",
+   "poblacion": 11603,
+   "superficie": 567
   },
   {
    "codigo": "16205",
@@ -1841,7 +2450,10 @@
    "lat": -36.53,
    "lon": -72.4283,
    "cabecera": "Portezuelo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 4862,
+   "superficie": 289
   },
   {
    "codigo": "16304",
@@ -1850,7 +2462,10 @@
    "lat": -36.5574,
    "lon": -71.5507,
    "cabecera": "San Fabián de Alico",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Punilla",
+   "poblacion": 4308,
+   "superficie": 1545
   },
   {
    "codigo": "16206",
@@ -1859,7 +2474,10 @@
    "lat": -36.6062,
    "lon": -72.5362,
    "cabecera": "Ñipas",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Itata",
+   "poblacion": 5755,
+   "superficie": 248
   },
   {
    "codigo": "16101",
@@ -1868,7 +2486,10 @@
    "lat": -36.6067,
    "lon": -72.0952,
    "cabecera": "Chillán",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 184739,
+   "superficie": 475
   },
   {
    "codigo": "8111",
@@ -1877,7 +2498,10 @@
    "lat": -36.6102,
    "lon": -72.9548,
    "cabecera": "Tomé",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 54946,
+   "superficie": 496
   },
   {
    "codigo": "16302",
@@ -1886,7 +2510,10 @@
    "lat": -36.6285,
    "lon": -71.8334,
    "cabecera": "Coihueco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Punilla",
+   "poblacion": 26881,
+   "superficie": 1773
   },
   {
    "codigo": "16103",
@@ -1895,7 +2522,10 @@
    "lat": -36.6296,
    "lon": -72.1311,
    "cabecera": "Chillán Viejo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 30907,
+   "superficie": 264
   },
   {
    "codigo": "16106",
@@ -1904,7 +2534,10 @@
    "lat": -36.7033,
    "lon": -71.8916,
    "cabecera": "Pinto",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 10827,
+   "superficie": 1105
   },
   {
    "codigo": "8107",
@@ -1913,7 +2546,10 @@
    "lat": -36.737,
    "lon": -72.9919,
    "cabecera": "Penco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 47367,
+   "superficie": 107
   },
   {
    "codigo": "8110",
@@ -1922,7 +2558,10 @@
    "lat": -36.7415,
    "lon": -73.1067,
    "cabecera": "Talcahuano",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 151749,
+   "superficie": 93
   },
   {
    "codigo": "16102",
@@ -1931,7 +2570,10 @@
    "lat": -36.7429,
    "lon": -72.2985,
    "cabecera": "Bulnes",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 21493,
+   "superficie": 427
   },
   {
    "codigo": "16107",
@@ -1940,7 +2582,10 @@
    "lat": -36.7439,
    "lon": -72.4689,
    "cabecera": "Quillón",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 17485,
+   "superficie": 407
   },
   {
    "codigo": "8112",
@@ -1949,7 +2594,10 @@
    "lat": -36.7916,
    "lon": -73.1029,
    "cabecera": "Hualpén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 91773,
+   "superficie": 46
   },
   {
    "codigo": "16108",
@@ -1958,7 +2606,10 @@
    "lat": -36.8007,
    "lon": -72.0315,
    "cabecera": "San Ignacio",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 16079,
+   "superficie": 362
   },
   {
    "codigo": "8101",
@@ -1967,7 +2618,10 @@
    "lat": -36.815,
    "lon": -73.0353,
    "cabecera": "Concepción",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 223574,
+   "superficie": 216
   },
   {
    "codigo": "8104",
@@ -1976,7 +2630,10 @@
    "lat": -36.8227,
    "lon": -72.658,
    "cabecera": "Florida",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 10624,
+   "superficie": 605
   },
   {
    "codigo": "8108",
@@ -1985,7 +2642,10 @@
    "lat": -36.8566,
    "lon": -73.1217,
    "cabecera": "San Pedro de la Paz",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 131808,
+   "superficie": 92
   },
   {
    "codigo": "16104",
@@ -1994,7 +2654,10 @@
    "lat": -36.8969,
    "lon": -72.0217,
    "cabecera": "El Carmen",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 12044,
+   "superficie": 667
   },
   {
    "codigo": "8103",
@@ -2003,7 +2666,10 @@
    "lat": -36.9136,
    "lon": -73.0256,
    "cabecera": "Chiguayante",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 85938,
+   "superficie": 63
   },
   {
    "codigo": "8105",
@@ -2012,7 +2678,10 @@
    "lat": -36.9729,
    "lon": -72.9403,
    "cabecera": "Hualqui",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 24333,
+   "superficie": 534
   },
   {
    "codigo": "16105",
@@ -2021,7 +2690,10 @@
    "lat": -36.9777,
    "lon": -72.0966,
    "cabecera": "Pemuco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 8448,
+   "superficie": 562
   },
   {
    "codigo": "8102",
@@ -2030,7 +2702,10 @@
    "lat": -36.9932,
    "lon": -73.1545,
    "cabecera": "Coronel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 116262,
+   "superficie": 273
   },
   {
    "codigo": "8303",
@@ -2039,7 +2714,10 @@
    "lat": -37.0328,
    "lon": -72.4005,
    "cabecera": "Cabrero",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 28573,
+   "superficie": 657
   },
   {
    "codigo": "8106",
@@ -2048,7 +2726,10 @@
    "lat": -37.0915,
    "lon": -73.1536,
    "cabecera": "Lota",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 43535,
+   "superficie": 115
   },
   {
    "codigo": "8313",
@@ -2057,7 +2738,10 @@
    "lat": -37.0963,
    "lon": -72.5615,
    "cabecera": "Yumbel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 21198,
+   "superficie": 729
   },
   {
    "codigo": "16109",
@@ -2066,7 +2750,10 @@
    "lat": -37.1223,
    "lon": -72.014,
    "cabecera": "Yungay",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Diguillín",
+   "poblacion": 17787,
+   "superficie": 825
   },
   {
    "codigo": "8109",
@@ -2075,7 +2762,10 @@
    "lat": -37.1685,
    "lon": -72.943,
    "cabecera": "Santa Juana",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Concepción",
+   "poblacion": 13749,
+   "superficie": 779
   },
   {
    "codigo": "8202",
@@ -2084,7 +2774,10 @@
    "lat": -37.2476,
    "lon": -73.3153,
    "cabecera": "Arauco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 36257,
+   "superficie": 957
   },
   {
    "codigo": "8310",
@@ -2093,7 +2786,10 @@
    "lat": -37.2623,
    "lon": -72.726,
    "cabecera": "San Rosendo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 3412,
+   "superficie": 92
   },
   {
    "codigo": "8304",
@@ -2102,7 +2798,10 @@
    "lat": -37.278,
    "lon": -72.7116,
    "cabecera": "La Laja",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 22389,
+   "superficie": 344
   },
   {
    "codigo": "8312",
@@ -2111,7 +2810,10 @@
    "lat": -37.2911,
    "lon": -71.9511,
    "cabecera": "Tucapel",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 14134,
+   "superficie": 911
   },
   {
    "codigo": "8302",
@@ -2120,7 +2822,10 @@
    "lat": -37.3291,
    "lon": -71.6728,
    "cabecera": "Antuco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 4073,
+   "superficie": 1959
   },
   {
    "codigo": "8301",
@@ -2129,7 +2834,10 @@
    "lat": -37.4674,
    "lon": -72.3588,
    "cabecera": "Los Ángeles",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 202331,
+   "superficie": 1751
   },
   {
    "codigo": "8309",
@@ -2138,7 +2846,10 @@
    "lat": -37.4709,
    "lon": -71.9808,
    "cabecera": "Quilleco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 9587,
+   "superficie": 1124
   },
   {
    "codigo": "8205",
@@ -2147,7 +2858,10 @@
    "lat": -37.4769,
    "lon": -73.3455,
    "cabecera": "Curanilahue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 32288,
+   "superficie": 1002
   },
   {
    "codigo": "8306",
@@ -2156,7 +2870,10 @@
    "lat": -37.5007,
    "lon": -72.6734,
    "cabecera": "Nacimiento",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 26315,
+   "superficie": 906
   },
   {
    "codigo": "8307",
@@ -2165,7 +2882,10 @@
    "lat": -37.5848,
    "lon": -72.5301,
    "cabecera": "Negrete",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 9737,
+   "superficie": 155
   },
   {
    "codigo": "8201",
@@ -2174,7 +2894,10 @@
    "lat": -37.6064,
    "lon": -73.6505,
    "cabecera": "Lebu",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 25522,
+   "superficie": 560
   },
   {
    "codigo": "8206",
@@ -2183,7 +2906,10 @@
    "lat": -37.6219,
    "lon": -73.4324,
    "cabecera": "Los Álamos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 21035,
+   "superficie": 601
   },
   {
    "codigo": "8311",
@@ -2192,7 +2918,10 @@
    "lat": -37.6659,
    "lon": -72.0203,
    "cabecera": "Santa Bárbara",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 13773,
+   "superficie": 1252
   },
   {
    "codigo": "9209",
@@ -2201,7 +2930,10 @@
    "lat": -37.6741,
    "lon": -72.5849,
    "cabecera": "Renaico",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 10250,
+   "superficie": 265
   },
   {
    "codigo": "8308",
@@ -2210,7 +2942,10 @@
    "lat": -37.6844,
    "lon": -72.0069,
    "cabecera": "Quilaco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 3988,
+   "superficie": 1127
   },
   {
    "codigo": "8305",
@@ -2219,7 +2954,10 @@
    "lat": -37.7236,
    "lon": -72.2421,
    "cabecera": "Mulchén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Biobío",
+   "poblacion": 29627,
+   "superficie": 1921
   },
   {
    "codigo": "8203",
@@ -2228,7 +2966,10 @@
    "lat": -37.7991,
    "lon": -73.3943,
    "cabecera": "Cañete",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 34537,
+   "superficie": 1087
   },
   {
    "codigo": "9201",
@@ -2237,7 +2978,10 @@
    "lat": -37.8021,
    "lon": -72.6976,
    "cabecera": "Angol",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 53262,
+   "superficie": 1196
   },
   {
    "codigo": "8314",
@@ -2246,7 +2990,10 @@
    "lat": -37.8799,
    "lon": -71.6381,
    "cabecera": "Ralco",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Biobío",
+   "poblacion": 5923,
+   "superficie": 2127
   },
   {
    "codigo": "9202",
@@ -2255,7 +3002,10 @@
    "lat": -37.9539,
    "lon": -72.4336,
    "cabecera": "Collipulli",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 24598,
+   "superficie": 1308
   },
   {
    "codigo": "9206",
@@ -2264,7 +3014,10 @@
    "lat": -37.9813,
    "lon": -72.838,
    "cabecera": "Los Sauces",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 7265,
+   "superficie": 849
   },
   {
    "codigo": "8204",
@@ -2273,7 +3026,10 @@
    "lat": -38.0154,
    "lon": -73.2279,
    "cabecera": "Contulmo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 6031,
+   "superficie": 640
   },
   {
    "codigo": "9208",
@@ -2282,7 +3038,10 @@
    "lat": -38.0338,
    "lon": -73.0739,
    "cabecera": "Purén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 11779,
+   "superficie": 464
   },
   {
    "codigo": "9204",
@@ -2291,7 +3050,10 @@
    "lat": -38.0643,
    "lon": -72.3743,
    "cabecera": "Ercilla",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 7733,
+   "superficie": 499
   },
   {
    "codigo": "9207",
@@ -2300,7 +3062,10 @@
    "lat": -38.1647,
    "lon": -72.9064,
    "cabecera": "Lumaco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 9548,
+   "superficie": 1108
   },
   {
    "codigo": "9211",
@@ -2309,7 +3074,10 @@
    "lat": -38.2324,
    "lon": -72.3364,
    "cabecera": "Victoria",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 34182,
+   "superficie": 1260
   },
   {
    "codigo": "9210",
@@ -2318,7 +3086,10 @@
    "lat": -38.2499,
    "lon": -72.6713,
    "cabecera": "Traiguén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 18843,
+   "superficie": 898
   },
   {
    "codigo": "8207",
@@ -2327,7 +3098,10 @@
    "lat": -38.34,
    "lon": -73.4909,
    "cabecera": "Tirúa",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Arauco",
+   "poblacion": 10417,
+   "superficie": 627
   },
   {
    "codigo": "9106",
@@ -2336,7 +3110,10 @@
    "lat": -38.4137,
    "lon": -72.782,
    "cabecera": "Galvarino",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 11996,
+   "superficie": 568
   },
   {
    "codigo": "9113",
@@ -2345,7 +3122,10 @@
    "lat": -38.4238,
    "lon": -72.3779,
    "cabecera": "Perquenco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 6905,
+   "superficie": 331
   },
   {
    "codigo": "9203",
@@ -2354,7 +3134,10 @@
    "lat": -38.4396,
    "lon": -71.8875,
    "cabecera": "Curacautín",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 17413,
+   "superficie": 1660
   },
   {
    "codigo": "9205",
@@ -2363,7 +3146,10 @@
    "lat": -38.4524,
    "lon": -71.3701,
    "cabecera": "Lonquimay",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Malleco",
+   "poblacion": 10251,
+   "superficie": 3937
   },
   {
    "codigo": "9108",
@@ -2372,7 +3158,10 @@
    "lat": -38.5326,
    "lon": -72.4325,
    "cabecera": "Lautaro",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 38013,
+   "superficie": 908
   },
   {
    "codigo": "9121",
@@ -2381,7 +3170,10 @@
    "lat": -38.6012,
    "lon": -72.8459,
    "cabecera": "Cholchol",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 11611,
+   "superficie": 430
   },
   {
    "codigo": "9119",
@@ -2390,7 +3182,10 @@
    "lat": -38.6699,
    "lon": -72.2217,
    "cabecera": "Vilcún",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 28151,
+   "superficie": 1416
   },
   {
    "codigo": "9102",
@@ -2399,7 +3194,10 @@
    "lat": -38.711,
    "lon": -73.1568,
    "cabecera": "Carahue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 24533,
+   "superficie": 1335
   },
   {
    "codigo": "9101",
@@ -2408,7 +3206,10 @@
    "lat": -38.7288,
    "lon": -72.6047,
    "cabecera": "Temuco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 282415,
+   "superficie": 465
   },
   {
    "codigo": "9111",
@@ -2417,7 +3218,10 @@
    "lat": -38.7434,
    "lon": -72.9491,
    "cabecera": "Nueva Imperial",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 32510,
+   "superficie": 729
   },
   {
    "codigo": "9112",
@@ -2426,7 +3230,10 @@
    "lat": -38.7661,
    "lon": -72.5938,
    "cabecera": "Padre Las Casas",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 76126,
+   "superficie": 463
   },
   {
    "codigo": "9116",
@@ -2435,7 +3242,10 @@
    "lat": -38.79,
    "lon": -73.3962,
    "cabecera": "Puerto Saavedra",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 12450,
+   "superficie": 390
   },
   {
    "codigo": "9110",
@@ -2444,7 +3254,10 @@
    "lat": -38.8517,
    "lon": -71.6929,
    "cabecera": "Melipeuco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 6138,
+   "superficie": 1109
   },
   {
    "codigo": "9103",
@@ -2453,7 +3266,10 @@
    "lat": -38.9351,
    "lon": -72.0317,
    "cabecera": "Cunco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 17526,
+   "superficie": 1891
   },
   {
    "codigo": "9105",
@@ -2462,7 +3278,10 @@
    "lat": -38.9561,
    "lon": -72.6265,
    "cabecera": "Freire",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 24606,
+   "superficie": 875
   },
   {
    "codigo": "9114",
@@ -2471,7 +3290,10 @@
    "lat": -38.9864,
    "lon": -72.642,
    "cabecera": "Pitrufquén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 24837,
+   "superficie": 577
   },
   {
    "codigo": "9117",
@@ -2480,7 +3302,10 @@
    "lat": -38.9946,
    "lon": -73.0893,
    "cabecera": "Teodoro Schmidt",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 15045,
+   "superficie": 654
   },
   {
    "codigo": "9107",
@@ -2489,7 +3314,10 @@
    "lat": -39.1006,
    "lon": -72.6758,
    "cabecera": "Gorbea",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 14414,
+   "superficie": 691
   },
   {
    "codigo": "9118",
@@ -2498,7 +3326,10 @@
    "lat": -39.1786,
    "lon": -73.1642,
    "cabecera": "Nueva Toltén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 9722,
+   "superficie": 850
   },
   {
    "codigo": "9115",
@@ -2507,7 +3338,10 @@
    "lat": -39.2817,
    "lon": -71.9589,
    "cabecera": "Pucón",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 28523,
+   "superficie": 1249
   },
   {
    "codigo": "9120",
@@ -2516,7 +3350,10 @@
    "lat": -39.2931,
    "lon": -72.2262,
    "cabecera": "Villarrica",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 55478,
+   "superficie": 1291
   },
   {
    "codigo": "9104",
@@ -2525,7 +3362,10 @@
    "lat": -39.3617,
    "lon": -71.5859,
    "cabecera": "Curarrehue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 7489,
+   "superficie": 1168
   },
   {
    "codigo": "9109",
@@ -2534,7 +3374,10 @@
    "lat": -39.3683,
    "lon": -72.6289,
    "cabecera": "Loncoche",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Cautín",
+   "poblacion": 23612,
+   "superficie": 973
   },
   {
    "codigo": "14103",
@@ -2543,7 +3386,10 @@
    "lat": -39.4513,
    "lon": -72.7734,
    "cabecera": "Lanco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 16752,
+   "superficie": 532
   },
   {
    "codigo": "14106",
@@ -2552,7 +3398,10 @@
    "lat": -39.5384,
    "lon": -72.9606,
    "cabecera": "San José de la Mariquina",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 21278,
+   "superficie": 1296
   },
   {
    "codigo": "14108",
@@ -2561,7 +3410,10 @@
    "lat": -39.643,
    "lon": -72.3324,
    "cabecera": "Panguipulli",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 34539,
+   "superficie": 3300
   },
   {
    "codigo": "14105",
@@ -2570,7 +3422,10 @@
    "lat": -39.6617,
    "lon": -72.9503,
    "cabecera": "Máfil",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 7095,
+   "superficie": 578
   },
   {
    "codigo": "14101",
@@ -2579,7 +3434,10 @@
    "lat": -39.8277,
    "lon": -73.2281,
    "cabecera": "Valdivia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 166080,
+   "superficie": 966
   },
   {
    "codigo": "14104",
@@ -2588,7 +3446,10 @@
    "lat": -39.8632,
    "lon": -72.8092,
    "cabecera": "Los Lagos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 19634,
+   "superficie": 1790
   },
   {
    "codigo": "14102",
@@ -2597,7 +3458,10 @@
    "lat": -39.8835,
    "lon": -73.431,
    "cabecera": "Corral",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 5302,
+   "superficie": 720
   },
   {
    "codigo": "14107",
@@ -2606,7 +3470,10 @@
    "lat": -40.0698,
    "lon": -72.8699,
    "cabecera": "Paillaco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Valdivia",
+   "poblacion": 20188,
+   "superficie": 901
   },
   {
    "codigo": "14202",
@@ -2615,7 +3482,10 @@
    "lat": -40.1291,
    "lon": -72.3906,
    "cabecera": "Futrono",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Ranco",
+   "poblacion": 14665,
+   "superficie": 2106
   },
   {
    "codigo": "14201",
@@ -2624,7 +3494,10 @@
    "lat": -40.2978,
    "lon": -73.0755,
    "cabecera": "La Unión",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Ranco",
+   "poblacion": 38036,
+   "superficie": 2130
   },
   {
    "codigo": "14203",
@@ -2633,7 +3506,10 @@
    "lat": -40.3243,
    "lon": -72.4815,
    "cabecera": "Lago Ranco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Ranco",
+   "poblacion": 9896,
+   "superficie": 1745
   },
   {
    "codigo": "14204",
@@ -2642,7 +3518,10 @@
    "lat": -40.3369,
    "lon": -72.951,
    "cabecera": "Río Bueno",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Ranco",
+   "poblacion": 31372,
+   "superficie": 2175
   },
   {
    "codigo": "10307",
@@ -2651,7 +3530,10 @@
    "lat": -40.4123,
    "lon": -73.0094,
    "cabecera": "San Pablo",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 10030,
+   "superficie": 628
   },
   {
    "codigo": "10301",
@@ -2660,7 +3542,10 @@
    "lat": -40.5781,
    "lon": -73.1407,
    "cabecera": "Osorno",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 161460,
+   "superficie": 955
   },
   {
    "codigo": "10306",
@@ -2669,7 +3554,10 @@
    "lat": -40.6046,
    "lon": -73.4691,
    "cabecera": "Puaucho",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Osorno",
+   "poblacion": 7512,
+   "superficie": 1518
   },
   {
    "codigo": "10304",
@@ -2678,7 +3566,10 @@
    "lat": -40.6871,
    "lon": -72.6011,
    "cabecera": "Entre Lagos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 11667,
+   "superficie": 1642
   },
   {
    "codigo": "10305",
@@ -2687,7 +3578,10 @@
    "lat": -40.7997,
    "lon": -73.2161,
    "cabecera": "Río Negro",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 14085,
+   "superficie": 1267
   },
   {
    "codigo": "10303",
@@ -2696,7 +3590,10 @@
    "lat": -40.9118,
    "lon": -73.1586,
    "cabecera": "Purranque",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 20369,
+   "superficie": 1450
   },
   {
    "codigo": "10302",
@@ -2705,7 +3602,10 @@
    "lat": -40.973,
    "lon": -72.8852,
    "cabecera": "Puerto Octay",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Osorno",
+   "poblacion": 8999,
+   "superficie": 1793
   },
   {
    "codigo": "10105",
@@ -2714,7 +3614,10 @@
    "lat": -41.1243,
    "lon": -73.0479,
    "cabecera": "Frutillar",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 18428,
+   "superficie": 828
   },
   {
    "codigo": "10104",
@@ -2723,7 +3626,10 @@
    "lat": -41.1532,
    "lon": -73.419,
    "cabecera": "Fresia",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 12261,
+   "superficie": 1274
   },
   {
    "codigo": "10107",
@@ -2732,7 +3638,10 @@
    "lat": -41.2616,
    "lon": -73.0043,
    "cabecera": "Llanquihue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 17591,
+   "superficie": 433
   },
   {
    "codigo": "10109",
@@ -2741,7 +3650,10 @@
    "lat": -41.3235,
    "lon": -72.977,
    "cabecera": "Puerto Varas",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 44578,
+   "superficie": 4020
   },
   {
    "codigo": "10106",
@@ -2750,7 +3662,10 @@
    "lat": -41.3946,
    "lon": -73.4614,
    "cabecera": "Los Muermos",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 17068,
+   "superficie": 1221
   },
   {
    "codigo": "10101",
@@ -2759,7 +3674,10 @@
    "lat": -41.4765,
    "lon": -72.9671,
    "cabecera": "Puerto Montt",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 245902,
+   "superficie": 1674
   },
   {
    "codigo": "10103",
@@ -2768,7 +3686,10 @@
    "lat": -41.4915,
    "lon": -72.3063,
    "cabecera": "Cochamó",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Llanquihue",
+   "poblacion": 4023,
+   "superficie": 3932
   },
   {
    "codigo": "10108",
@@ -2777,7 +3698,10 @@
    "lat": -41.6243,
    "lon": -73.5977,
    "cabecera": "Maullín",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 14216,
+   "superficie": 806
   },
   {
    "codigo": "10102",
@@ -2786,7 +3710,10 @@
    "lat": -41.7657,
    "lon": -73.1454,
    "cabecera": "Calbuco",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Llanquihue",
+   "poblacion": 33985,
+   "superficie": 588
   },
   {
    "codigo": "10202",
@@ -2795,7 +3722,10 @@
    "lat": -41.8749,
    "lon": -73.8139,
    "cabecera": "Ancud",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 38991,
+   "superficie": 1739
   },
   {
    "codigo": "10403",
@@ -2804,7 +3734,10 @@
    "lat": -41.9613,
    "lon": -72.47,
    "cabecera": "Río Negro",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Palena",
+   "poblacion": 8944,
+   "superficie": 2892
   },
   {
    "codigo": "10209",
@@ -2813,7 +3746,10 @@
    "lat": -42.1452,
    "lon": -73.4836,
    "cabecera": "Quemchi",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 8352,
+   "superficie": 441
   },
   {
    "codigo": "10205",
@@ -2822,7 +3758,10 @@
    "lat": -42.3726,
    "lon": -73.6558,
    "cabecera": "Dalcahue",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 13762,
+   "superficie": 1229
   },
   {
    "codigo": "10204",
@@ -2831,7 +3770,10 @@
    "lat": -42.4391,
    "lon": -73.5992,
    "cabecera": "Curaco de Vélez",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 3829,
+   "superficie": 79
   },
   {
    "codigo": "10201",
@@ -2840,7 +3782,10 @@
    "lat": -42.4704,
    "lon": -73.779,
    "cabecera": "Castro",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 43807,
+   "superficie": 467
   },
   {
    "codigo": "10210",
@@ -2849,7 +3794,10 @@
    "lat": -42.4723,
    "lon": -73.4905,
    "cabecera": "Achao",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 8088,
+   "superficie": 158
   },
   {
    "codigo": "10206",
@@ -2858,7 +3806,10 @@
    "lat": -42.6007,
    "lon": -73.6734,
    "cabecera": "Puqueldón",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Chiloé",
+   "poblacion": 3921,
+   "superficie": 96
   },
   {
    "codigo": "10203",
@@ -2867,7 +3818,10 @@
    "lat": -42.6235,
    "lon": -73.7743,
    "cabecera": "Chonchi",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 14858,
+   "superficie": 1365
   },
   {
    "codigo": "10207",
@@ -2876,7 +3830,10 @@
    "lat": -42.8867,
    "lon": -73.4728,
    "cabecera": "Queilén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 5385,
+   "superficie": 330
   },
   {
    "codigo": "10401",
@@ -2885,7 +3842,10 @@
    "lat": -42.9193,
    "lon": -72.7076,
    "cabecera": "Chaitén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Palena",
+   "poblacion": 5071,
+   "superficie": 8290
   },
   {
    "codigo": "10208",
@@ -2894,7 +3854,10 @@
    "lat": -43.1189,
    "lon": -73.6236,
    "cabecera": "Quellón",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Chiloé",
+   "poblacion": 27192,
+   "superficie": 3345
   },
   {
    "codigo": "10402",
@@ -2903,7 +3866,10 @@
    "lat": -43.1862,
    "lon": -71.8661,
    "cabecera": "Futaleufú",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Palena",
+   "poblacion": 2623,
+   "superficie": 1237
   },
   {
    "codigo": "10404",
@@ -2912,7 +3878,10 @@
    "lat": -43.6181,
    "lon": -71.801,
    "cabecera": "Palena",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Palena",
+   "poblacion": 1711,
+   "superficie": 2654
   },
   {
    "codigo": "11203",
@@ -2921,7 +3890,10 @@
    "lat": -43.8944,
    "lon": -73.7414,
    "cabecera": "Melinka",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Aysén",
+   "poblacion": 1843,
+   "superficie": 631
   },
   {
    "codigo": "11102",
@@ -2930,7 +3902,10 @@
    "lat": -44.2402,
    "lon": -71.8506,
    "cabecera": "Lago Verde",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Coyhaique",
+   "poblacion": 852,
+   "superficie": 5438
   },
   {
    "codigo": "11202",
@@ -2939,7 +3914,10 @@
    "lat": -44.7286,
    "lon": -72.6795,
    "cabecera": "Puerto Cisnes",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Aysén",
+   "poblacion": 6517,
+   "superficie": 15409
   },
   {
    "codigo": "11201",
@@ -2948,7 +3926,10 @@
    "lat": -45.4015,
    "lon": -72.6895,
    "cabecera": "Puerto Aysén",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Aysén",
+   "poblacion": 23959,
+   "superficie": 29906
   },
   {
    "codigo": "11101",
@@ -2957,7 +3938,10 @@
    "lat": -45.5795,
    "lon": -72.0564,
    "cabecera": "Coyhaique",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Coyhaique",
+   "poblacion": 57818,
+   "superficie": 7280
   },
   {
    "codigo": "11402",
@@ -2966,7 +3950,10 @@
    "lat": -46.2934,
    "lon": -71.9374,
    "cabecera": "Puerto Ibáñez",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "General Carrera",
+   "poblacion": 2666,
+   "superficie": 6002
   },
   {
    "codigo": "11401",
@@ -2975,7 +3962,10 @@
    "lat": -46.5427,
    "lon": -71.7246,
    "cabecera": "Chile Chico",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "General Carrera",
+   "poblacion": 4865,
+   "superficie": 5754
   },
   {
    "codigo": "11301",
@@ -2984,7 +3974,10 @@
    "lat": -47.2524,
    "lon": -72.5719,
    "cabecera": "Cochrane",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Capitán Prat",
+   "poblacion": 3490,
+   "superficie": 8640
   },
   {
    "codigo": "11303",
@@ -2993,7 +3986,10 @@
    "lat": -47.8,
    "lon": -73.5377,
    "cabecera": "Caleta Tortel",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Capitán Prat",
+   "poblacion": 523,
+   "superficie": 20106
   },
   {
    "codigo": "11302",
@@ -3002,7 +3998,10 @@
    "lat": -48.4664,
    "lon": -72.5598,
    "cabecera": "Villa O'Higgins",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Capitán Prat",
+   "poblacion": 625,
+   "superficie": 7774
   },
   {
    "codigo": "12402",
@@ -3011,7 +4010,10 @@
    "lat": -51.2606,
    "lon": -72.317,
    "cabecera": "Cerro Castillo",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Última Esperanza",
+   "poblacion": 1209,
+   "superficie": 6515
   },
   {
    "codigo": "12401",
@@ -3020,7 +4022,10 @@
    "lat": -51.7309,
    "lon": -72.4919,
    "cabecera": "Puerto Natales",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Última Esperanza",
+   "poblacion": 21477,
+   "superficie": 48695
   },
   {
    "codigo": "12104",
@@ -3029,7 +4034,10 @@
    "lat": -52.3029,
    "lon": -69.7029,
    "cabecera": "Villa Punta Delgada",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Magallanes",
+   "poblacion": 799,
+   "superficie": 6742
   },
   {
    "codigo": "12102",
@@ -3038,7 +4046,10 @@
    "lat": -52.4281,
    "lon": -71.4064,
    "cabecera": "Villa Tehuelches",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Magallanes",
+   "poblacion": 274,
+   "superficie": 3497
   },
   {
    "codigo": "12302",
@@ -3047,7 +4058,10 @@
    "lat": -52.7758,
    "lon": -69.2904,
    "cabecera": "Cerro Sombrero",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Tierra del Fuego",
+   "poblacion": 1158,
+   "superficie": 4284
   },
   {
    "codigo": "12103",
@@ -3056,7 +4070,10 @@
    "lat": -52.8481,
    "lon": -72.4528,
    "cabecera": "",
-   "origen": "centroide"
+   "origen": "centroide",
+   "provincia": "Magallanes",
+   "poblacion": 617,
+   "superficie": 9159
   },
   {
    "codigo": "12101",
@@ -3065,7 +4082,10 @@
    "lat": -53.15,
    "lon": -70.9164,
    "cabecera": "Punta Arenas",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Magallanes",
+   "poblacion": 131592,
+   "superficie": 17769
   },
   {
    "codigo": "12301",
@@ -3074,7 +4094,10 @@
    "lat": -53.2951,
    "lon": -70.3639,
    "cabecera": "Porvenir",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Tierra del Fuego",
+   "poblacion": 6801,
+   "superficie": 7348
   },
   {
    "codigo": "12303",
@@ -3083,7 +4106,10 @@
    "lat": -53.6661,
    "lon": -69.6144,
    "cabecera": "Cameron",
-   "origen": "entidad"
+   "origen": "entidad",
+   "provincia": "Tierra del Fuego",
+   "poblacion": 405,
+   "superficie": 11019
   },
   {
    "codigo": "12201",
@@ -3092,7 +4118,10 @@
    "lat": -54.9356,
    "lon": -67.6046,
    "cabecera": "Puerto Williams",
-   "origen": "capital"
+   "origen": "capital",
+   "provincia": "Antártica Chilena",
+   "poblacion": 2063,
+   "superficie": 15811
   }
  ]
 }

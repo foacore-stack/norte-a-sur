@@ -7,6 +7,8 @@ export interface Dialogo {
   cuerpo: HTMLDivElement;
   abrir(): void;
   cerrar(): void;
+  /** Cambia el título. */
+  titular(titulo: string): void;
   abierto(): boolean;
 }
 
@@ -16,13 +18,14 @@ export function crearDialogo(titulo: string, alCerrar?: () => void): Dialogo {
   const id = `dialogo-${++contador}`;
   const cuerpo = el('div', { class: 'dialogo-cuerpo' });
   const cerrar = el('button', { type: 'button', class: 'boton-icono dialogo-cerrar', 'aria-label': 'Cerrar' }, '✕');
+  const encabezado = el('h2', { id, tabindex: '-1', autofocus: true }, titulo);
   const elemento = el(
     'dialog',
     { class: 'dialogo', 'aria-labelledby': id },
     el(
       'div',
       { class: 'dialogo-contenido' },
-      el('div', { class: 'dialogo-cabecera' }, el('h2', { id, tabindex: '-1', autofocus: true }, titulo), cerrar),
+      el('div', { class: 'dialogo-cabecera' }, encabezado, cerrar),
       cuerpo,
     ),
   );
@@ -42,6 +45,7 @@ export function crearDialogo(titulo: string, alCerrar?: () => void): Dialogo {
       else elemento.setAttribute('open', '');
     },
     cerrar: () => elemento.close(),
+    titular: (nuevo) => (encabezado.textContent = nuevo),
     abierto: () => elemento.open,
   };
 }
